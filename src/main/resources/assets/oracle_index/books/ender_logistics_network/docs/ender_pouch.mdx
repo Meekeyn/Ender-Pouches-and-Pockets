@@ -1,0 +1,62 @@
+---
+title: Ender Pouch
+icon: ender_logistics_network:ender_pouch
+related_items: ["ender_logistics_network:ender_pouch"]
+---
+
+# Ender Pouch
+
+## Recipes
+
+Any one of three shapeless recipes:
+
+![Leather + Eye of Ender + string](@ender_logistics_network:recipe_ender_pouch_1){center width=150}
+
+![Eye of Ender + bundle](@ender_logistics_network:recipe_ender_pouch_2){center width=150}
+
+![Advanced Bundle + blaze rod](@ender_logistics_network:recipe_ender_pouch_3){center width=150}
+
+> [!WARNING]
+> Empty the bundle first. Items inside a bundle used in a recipe are lost.
+
+> [!NOTE]
+> In Minecraft 1.21.1 the vanilla Bundle is experimental. Recipes that use it need a world with the Bundle experiment enabled.
+
+## Modes
+
+| Mode | How you get it | Right-click in the air opens |
+| --- | --- | --- |
+| Ender Chest | A new, unlinked pouch | Your own Ender Chest |
+| Hopper channel | Shift + right-click an Ender Hopper | The hopper's 9-slot channel |
+| Station channel | Bound or copied in the Binder Station | A 9-slot channel |
+
+The tooltip of a linked pouch shows the first 6 characters of the channel ID. The same short ID is shown in the channel window.
+
+![The three looks of the pouch](@ender_logistics_network:pouch_modes_en){center width=300}
+
+## Linking to blocks
+
+- **Ender Hopper without a channel:** Shift + right-click creates a channel. A hopper takes only one pouch this way; make more copies in the [Binder Station](binder_station.mdx).
+- **Empty vanilla barrel:** with a hopper-linked pouch, Shift + right-click turns it into a [Linked Barrel](ender_hopper.mdx). The pouch is used up.
+- A pouch that got its channel from the station alone (never from a hopper) cannot be linked to a hopper or a barrel.
+- A hopper-linked pouch used on another free Ender Hopper gets a **new** channel and leaves the old one.
+
+## Curios slot
+
+With Curios installed, put the pouch in the **Pouch** slot.
+
+- A button in the inventory opens the equipped pouch.
+- The `<` button in the opened window returns to the inventory.
+- The pouch stays with you after death (see [Configuration](config.mdx)).
+
+![Pouch button in the inventory](@ender_logistics_network:pouch_inventory_button){center width=200}
+
+## Ender Chest protection
+
+When the pouch opens your Ender Chest, a **padlock** button appears at the top right. While it is closed (default), an unlinked pouch cannot be put into the Ender Chest by accident. Linked pouches can. Click the padlock to change it; the game remembers your choice.
+
+![Padlock button in the Ender Chest window](@ender_logistics_network:pouch_protection){center width=320}
+
+## Lost channel
+
+A channel is deleted when its Ender Hopper is broken. A pouch of that channel then reports that the channel is lost on next use and becomes an ordinary Ender Chest pouch.

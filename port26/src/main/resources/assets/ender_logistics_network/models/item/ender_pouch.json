@@ -1,0 +1,20 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ender_logistics_network:item/ender_pouch"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "ender_logistics_network:mode": 1.0
+      },
+      "model": "ender_logistics_network:item/ender_pouch_channel"
+    },
+    {
+      "predicate": {
+        "ender_logistics_network:mode": 2.0
+      },
+      "model": "ender_logistics_network:item/ender_pouch_hopper"
+    }
+  ]
+}

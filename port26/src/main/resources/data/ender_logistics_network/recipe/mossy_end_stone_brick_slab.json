@@ -1,0 +1,13 @@
+{
+  "key": {
+    "B": "ender_logistics_network:mossy_end_stone_bricks"
+  },
+  "pattern": [
+    "BBB"
+  ],
+  "result": {
+    "count": 6,
+    "id": "ender_logistics_network:mossy_end_stone_brick_slab"
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,66 @@
+---
+title: Data packs
+icon: minecraft:chest
+---
+
+# Data packs
+
+A data pack goes in `<world>/datapacks/`, uses `pack_format` 48 and is applied with `/reload` (structure changes need a world restart). To override a file of the mod, use the same path in your pack.
+
+## Remove a recipe
+
+```json data/ender_logistics_network/recipe/ender_hopper.json
+{
+  "neoforge:conditions": [ { "type": "neoforge:false" } ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [ { "item": "minecraft:stick" } ],
+  "result": { "id": "minecraft:stick" }
+}
+```
+
+## Change structure loot
+
+Override a file in `data/ender_logistics_network/loot_table/`:
+
+| File | Used by |
+| --- | --- |
+| `chests/ruined_temple_treasure`, `_surface_chest`, `_barrel` | Ruined Temple |
+| `archaeology/ruined_temple` | Suspicious sand |
+| `chests/ruined_tower_chest`, `_barrel` | Ruined Tower |
+| `chests/ender_oasis_barrel` | Ender Oasis |
+| `chests/treasure_vault_barrel` | Treasure Vault |
+| `chests/ender_end_junk` | End outposts |
+
+## Turn a structure off
+
+Replace its biome list with an empty one. Tags: `ruined_temple`, `ruined_tower`, `ender_oasis`, `treasure_vault`, `ender_end_outpost` (all three End buildings).
+
+```json data/ender_logistics_network/tags/worldgen/biome/has_structure/ruined_temple.json
+{ "replace": true, "values": [] }
+```
+
+How often they appear is set in `data/ender_logistics_network/worldgen/structure_set/` (`spacing`, `separation`).
+
+## Loot modifiers
+
+The mod adds the Ender Pouch to vanilla loot with NeoForge global loot modifiers. Its type `ender_logistics_network:add_item` adds one fixed item: `conditions`, `item`, `count` (default 1).
+
+```json data/ender_logistics_network/loot_modifiers/ender_pouch_from_enderman.json
+{
+  "type": "ender_logistics_network:add_item",
+  "conditions": [
+    { "condition": "neoforge:loot_table_id", "loot_table_id": "minecraft:entities/enderman" },
+    { "condition": "minecraft:random_chance", "chance": 0.05 }
+  ],
+  "item": "ender_logistics_network:ender_pouch",
+  "count": 1
+}
+```
+
+This raises the Enderman drop from 0.5% to 5%. Set `chance` to 0 to switch it off. Files: `ender_pouch_from_` + `enderman`, `village`, `ruined_portal`, `stronghold`.
+
+A new modifier of your own must be listed in `data/neoforge/loot_modifiers/global_loot_modifiers.json` with `"replace": false`.
+
+## Curios
+
+The item tag `curios:pouch` lists what fits in the Pouch slot. The slot itself is in `data/ender_logistics_network/curios/slots/pouch.json`.

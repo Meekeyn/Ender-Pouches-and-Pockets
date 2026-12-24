@@ -1,0 +1,34 @@
+{
+  "parent": "minecraft:adventure/root",
+  "display": {
+    "icon": {
+      "item": "ender_logistics_network:ender_hopper"
+    },
+    "title": { "translate": "advancement.ender_logistics_network.ender_hopper.title" },
+
+    "description": { "translate": "advancement.ender_logistics_network.ender_hopper.description" },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_pouch": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ender_logistics_network:ender_hopper"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_pouch"
+    ]
+  ]
+}

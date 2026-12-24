@@ -1,0 +1,7 @@
+{
+    "parent":  "ender_logistics_network:item/template_advanced_bundle_open_front",
+    "textures":  {
+                     "layer0":  "ender_logistics_network:item/advanced_bundle_blue_open_front",
+                     "layer1":  "ender_logistics_network:item/advanced_bundle_gold_outline_open_front"
+                 }
+}

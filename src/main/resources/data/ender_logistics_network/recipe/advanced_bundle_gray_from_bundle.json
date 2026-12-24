@@ -1,0 +1,24 @@
+﻿{
+    "type":  "minecraft:crafting_shapeless",
+    "ingredients":  [
+                        {
+                            "item":  "minecraft:ender_pearl"
+                        },
+                        {
+                            "item":  "minecraft:bundle"
+                        },
+                        {
+                            "item":  "minecraft:gray_dye"
+                        }
+                    ],
+    "result":  {
+                   "id":  "ender_logistics_network:advanced_bundle",
+                   "count":  1,
+                   "components":  {
+                                      "minecraft:dyed_color":  {
+                                                                   "rgb":  4673362,
+                                                                   "show_in_tooltip":  true
+                                                               }
+                                  }
+               }
+}

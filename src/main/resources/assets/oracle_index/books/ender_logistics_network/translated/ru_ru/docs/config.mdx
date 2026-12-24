@@ -1,0 +1,63 @@
+---
+title: Конфиг
+icon: minecraft:comparator
+---
+
+# Конфиг
+
+## Где менять
+
+- В игре: **Моды → Ender Pouches & Pockets → Конфиг**.
+- Файл: `config/ender_logistics_network-common.toml`.
+
+> [!IMPORTANT]
+> На сервере меняйте файл **сервера**. Экран в игре меняет только файл на вашем компьютере, а сервер не отправляет его игрокам. Держите оба одинаковыми.
+
+![Экран настроек](@ender_logistics_network:config_general){center width=200}
+
+## Значения по умолчанию
+
+```toml ender_logistics_network-common.toml
+curiosPouchKeepOnDeath = true
+advancedBundleCapacity = 64
+advancedBundleMode = "DEFAULT"
+advancedBundleEnabled = true
+linkedBarrelEnabled = true
+woodenHopperEnabled = true
+enderHopperEnabled = true
+enderHopperFunctionEnabled = true
+binderStationPouchCreationEnabled = true
+enderPouchChestEnabled = true
+```
+
+## Улучшенный мешочек
+
+| Параметр | Значения | Действие |
+| --- | --- | --- |
+| `advancedBundleCapacity` | 1–256, по умолчанию 64 | Сколько предметов помещается. Кнопки `-` и `+` меняют на 16, число можно ввести вручную. При уменьшении вещи внутри остаются. |
+| `advancedBundleMode` | `DEFAULT`, `VANILLA_UNSTACKABLES` | Какие предметы принимаются, см. [Улучшенный мешочек](advanced_bundle.mdx) |
+| `advancedBundleEnabled` | по умолчанию true | `false`: мешочком нельзя пользоваться. Вещи внутри сохраняются до включения. |
+
+## Воронки и бочка
+
+| Параметр | Что будет при `false` |
+| --- | --- |
+| `enderHopperEnabled` | Эндер-воронки нельзя поставить. Два параметра ниже тоже станут `false`. |
+| `enderHopperFunctionEnabled` | Эндер-воронки перестают переносить предметы, мешочки к ним не привязываются. `linkedBarrelEnabled` тоже станет `false`. |
+| `linkedBarrelEnabled` | Бочки нельзя превратить в связанные, а предмет связанной бочки нельзя поставить |
+| `woodenHopperEnabled` | Деревянные воронки нельзя поставить. Стоящие работают. |
+
+> [!NOTE]
+> Повторное включение `enderHopperEnabled` не включает зависимые параметры. Включите их вручную.
+
+## Мешочек и станция
+
+| Параметр | Действие |
+| --- | --- |
+| `enderPouchChestEnabled` | `false`: непривязанный мешочек не открывает эндер-сундук. Каналы работают. |
+| `binderStationPouchCreationEnabled` | `false`: станция не привязывает и не копирует. **Очистить** работает. |
+| `curiosPouchKeepOnDeath` | `true`: мешочек в слоте Curios остаётся после смерти. `false`: действуют обычные правила Curios. |
+
+## Чего не делает отключение
+
+Параметры `...Enabled` не убирают рецепты и добычу. Отключённый предмет всё ещё можно скрафтить и найти. Чтобы убрать его полностью, используйте ещё и [датапак](datapacks.mdx).

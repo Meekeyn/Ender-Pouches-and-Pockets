@@ -1,0 +1,7 @@
+{
+    "variants":  {
+                     "":  {
+                              "model":  "ender_logistics_network:block/mossy_end_stone_bricks"
+                          }
+                 }
+}

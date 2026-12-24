@@ -1,0 +1,105 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ender_logistics_network:item/advanced_bundle",
+    "layer1": "ender_logistics_network:item/advanced_bundle_gold_outline"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "ender_logistics_network:color": 1
+      },
+      "model": "ender_logistics_network:item/advanced_bundle_white"
+    },
+    {
+      "predicate": {
+        "ender_logistics_network:color": 2
+      },
+      "model": "ender_logistics_network:item/advanced_bundle_orange"
+    },
+    {
+      "predicate": {
+        "ender_logistics_network:color": 3
+      },
+      "model": "ender_logistics_network:item/advanced_bundle_magenta"
+    },
+    {
+      "predicate": {
+        "ender_logistics_network:color": 4
+      },
+      "model": "ender_logistics_network:item/advanced_bundle_light_blue"
+    },
+    {
+      "predicate": {
+        "ender_logistics_network:color": 5
+      },
+      "model": "ender_logistics_network:item/advanced_bundle_yellow"
+    },
+    {
+      "predicate": {
+        "ender_logistics_network:color": 6
+      },
+      "model": "ender_logistics_network:item/advanced_bundle_lime"
+    },
+    {
+      "predicate": {
+        "ender_logistics_network:color": 7
+      },
+      "model": "ender_logistics_network:item/advanced_bundle_pink"
+    },
+    {
+      "predicate": {
+        "ender_logistics_network:color": 8
+      },
+      "model": "ender_logistics_network:item/advanced_bundle_gray"
+    },
+    {
+      "predicate": {
+        "ender_logistics_network:color": 9
+      },
+      "model": "ender_logistics_network:item/advanced_bundle_light_gray"
+    },
+    {
+      "predicate": {
+        "ender_logistics_network:color": 10
+      },
+      "model": "ender_logistics_network:item/advanced_bundle_cyan"
+    },
+    {
+      "predicate": {
+        "ender_logistics_network:color": 11
+      },
+      "model": "ender_logistics_network:item/advanced_bundle_purple"
+    },
+    {
+      "predicate": {
+        "ender_logistics_network:color": 12
+      },
+      "model": "ender_logistics_network:item/advanced_bundle_blue"
+    },
+    {
+      "predicate": {
+        "ender_logistics_network:color": 13
+      },
+      "model": "ender_logistics_network:item/advanced_bundle_brown"
+    },
+    {
+      "predicate": {
+        "ender_logistics_network:color": 14
+      },
+      "model": "ender_logistics_network:item/advanced_bundle_green"
+    },
+    {
+      "predicate": {
+        "ender_logistics_network:color": 15
+      },
+      "model": "ender_logistics_network:item/advanced_bundle_red"
+    },
+    {
+      "predicate": {
+        "ender_logistics_network:color": 16
+      },
+      "model": "ender_logistics_network:item/advanced_bundle_black"
+    }
+  ]
+}

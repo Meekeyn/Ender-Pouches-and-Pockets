@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "ender_logistics_network:wooden_hopper",
+    "ender_logistics_network:linked_barrel"
+  ]
+}

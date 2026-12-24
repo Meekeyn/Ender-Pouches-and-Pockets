@@ -1,0 +1,10 @@
+{
+  "cookingtime": 200,
+  "experience": 0.1,
+  "ingredient": "minecraft:end_stone_bricks",
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "result": {
+    "id": "ender_logistics_network:cracked_end_stone_bricks"
+  }
+}

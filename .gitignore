@@ -1,0 +1,19 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# Game run folders
+run/
+run-data/
+port26/run-*/
+
+# IDE
+.idea/
+*.iml
+
+# Local only
+tmp/
+dist/
+logs/
+*~

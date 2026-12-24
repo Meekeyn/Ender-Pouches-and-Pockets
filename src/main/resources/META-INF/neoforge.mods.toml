@@ -1,0 +1,44 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+issueTrackerURL=""
+showAsResourcePack=false
+
+[[mods]]
+modId="ender_logistics_network"
+version="1.0.0"
+displayName="Ender Pouches & Pockets"
+updateJSONURL=""
+displayURL=""
+logoFile="icon.png"
+credits="meekeyn"
+authors="meekeyn"
+description='''Ender-based logistics, pouches, hoppers, barrels, and linked storage.'''
+
+[[dependencies.ender_logistics_network]]
+    modId="neoforge"
+    mandatory=true
+    versionRange="[21.1,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.ender_logistics_network]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.21.1,1.22)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.ender_logistics_network]]
+    modId="curios"
+    type="optional"
+    versionRange="[9.0.0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.ender_logistics_network]]
+    modId="create"
+    type="optional"
+    versionRange="[6.0.0,)"
+    ordering="AFTER"
+    side="BOTH"

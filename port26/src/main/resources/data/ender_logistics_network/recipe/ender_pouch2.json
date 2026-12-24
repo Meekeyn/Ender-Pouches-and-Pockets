@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "ender_logistics_network:advanced_bundle",
+    "minecraft:blaze_rod"
+  ],
+  "result": {
+    "id": "ender_logistics_network:ender_pouch",
+    "count": 1
+  }
+}

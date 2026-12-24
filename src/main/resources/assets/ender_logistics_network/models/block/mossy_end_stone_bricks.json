@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "all":  "ender_logistics_network:block/mossy_end_stone_bricks"
+                 },
+    "parent":  "minecraft:block/cube_all"
+}

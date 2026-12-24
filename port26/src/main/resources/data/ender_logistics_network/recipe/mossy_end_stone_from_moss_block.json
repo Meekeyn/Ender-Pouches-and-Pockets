@@ -1,0 +1,10 @@
+{
+  "ingredients": [
+    "minecraft:end_stone",
+    "minecraft:moss_block"
+  ],
+  "result": {
+    "id": "ender_logistics_network:mossy_end_stone"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

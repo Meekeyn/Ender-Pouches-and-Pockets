@@ -1,0 +1,37 @@
+{
+  "parent": "minecraft:adventure/root",
+  "display": {
+    "icon": {
+      "id": "ender_logistics_network:ender_pouch"
+    },
+    "title": {
+      "translate": "advancement.ender_logistics_network.ender_pouch.title"
+    },
+    "description": {
+      "translate": "advancement.ender_logistics_network.ender_pouch.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_pouch": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ender_logistics_network:ender_pouch"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_pouch"
+    ]
+  ]
+}

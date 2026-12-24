@@ -1,0 +1,63 @@
+---
+title: Configuration
+icon: minecraft:comparator
+---
+
+# Configuration
+
+## Where to change it
+
+- In game: **Mods → Ender Pouches & Pockets → Config**.
+- File: `config/ender_logistics_network-common.toml`.
+
+> [!IMPORTANT]
+> On a server, edit the **server's** file. The in-game screen changes only your own computer's file, and the file is not sent from server to players. Keep both the same.
+
+![Config screen](@ender_logistics_network:config_general){center width=200}
+
+## Default values
+
+```toml ender_logistics_network-common.toml
+curiosPouchKeepOnDeath = true
+advancedBundleCapacity = 64
+advancedBundleMode = "DEFAULT"
+advancedBundleEnabled = true
+linkedBarrelEnabled = true
+woodenHopperEnabled = true
+enderHopperEnabled = true
+enderHopperFunctionEnabled = true
+binderStationPouchCreationEnabled = true
+enderPouchChestEnabled = true
+```
+
+## Advanced Bundle
+
+| Option | Values | Effect |
+| --- | --- | --- |
+| `advancedBundleCapacity` | 1–256, default 64 | How many items fit. The `-` and `+` buttons step by 16, or type a number. Lowering it keeps items already inside. |
+| `advancedBundleMode` | `DEFAULT`, `VANILLA_UNSTACKABLES` | Which items are accepted, see [Advanced Bundle](advanced_bundle.mdx) |
+| `advancedBundleEnabled` | default true | `false`: the bundle cannot be used. Items inside stay until you enable it again. |
+
+## Hoppers and barrel
+
+| Option | Effect of `false` |
+| --- | --- |
+| `enderHopperEnabled` | Ender Hoppers cannot be placed. Also forces the two options below to `false`. |
+| `enderHopperFunctionEnabled` | Ender Hoppers stop moving items, pouches cannot be linked to them. Also forces `linkedBarrelEnabled` to `false`. |
+| `linkedBarrelEnabled` | Barrels cannot be turned into Linked Barrels, and the barrel item cannot be placed |
+| `woodenHopperEnabled` | Wooden Hoppers cannot be placed. Placed ones work. |
+
+> [!NOTE]
+> Turning `enderHopperEnabled` back on does not restore the dependent options. Enable them again yourself.
+
+## Pouch and station
+
+| Option | Effect |
+| --- | --- |
+| `enderPouchChestEnabled` | `false`: an unlinked pouch does not open the Ender Chest. Channels still work. |
+| `binderStationPouchCreationEnabled` | `false`: the station cannot bind or copy. **Clear** still works. |
+| `curiosPouchKeepOnDeath` | `true`: the pouch in the Curios slot stays on death. `false`: the usual Curios rules apply. |
+
+## What "disabled" does not do
+
+The `...Enabled` options do not remove recipes or loot. A disabled item can still be crafted and found. To remove it completely, also use a [data pack](datapacks.mdx).

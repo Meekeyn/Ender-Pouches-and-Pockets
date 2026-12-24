@@ -1,0 +1,71 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "base": {
+    "parent": "minecraft:item/generated",
+    "textures": {
+      "layer0": "ender_logistics_network:item/wood_hopper"
+    }
+  },
+  "perspectives": {
+    "ground": {
+      "parent": "ender_logistics_network:block/wooden_hopper_side",
+      "display": {
+        "ground": {
+          "rotation": [0, 0, 0],
+          "translation": [0, 3, 0],
+          "scale": [0.35, 0.35, 0.35]
+        }
+      }
+    },
+    "thirdperson_righthand": {
+      "parent": "ender_logistics_network:block/wooden_hopper_side",
+      "display": {
+        "thirdperson_righthand": {
+          "rotation": [75, 45, 0],
+          "translation": [0, 2.5, 0],
+          "scale": [0.35, 0.35, 0.35]
+        }
+      }
+    },
+    "thirdperson_lefthand": {
+      "parent": "ender_logistics_network:block/wooden_hopper_side",
+      "display": {
+        "thirdperson_lefthand": {
+          "rotation": [75, 45, 0],
+          "translation": [0, 2.5, 0],
+          "scale": [0.35, 0.35, 0.35]
+        }
+      }
+    },
+    "firstperson_righthand": {
+      "parent": "ender_logistics_network:block/wooden_hopper_side",
+      "display": {
+        "firstperson_righthand": {
+          "rotation": [0, 45, 0],
+          "translation": [0, 0, 0],
+          "scale": [0.4, 0.4, 0.4]
+        }
+      }
+    },
+    "firstperson_lefthand": {
+      "parent": "ender_logistics_network:block/wooden_hopper_side",
+      "display": {
+        "firstperson_lefthand": {
+          "rotation": [0, 225, 0],
+          "translation": [0, 0, 0],
+          "scale": [0.4, 0.4, 0.4]
+        }
+      }
+    },
+    "fixed": {
+      "parent": "ender_logistics_network:block/wooden_hopper_side",
+      "display": {
+        "fixed": {
+          "rotation": [0, 0, 0],
+          "translation": [0, 0, 0],
+          "scale": [0.5, 0.5, 0.5]
+        }
+      }
+    }
+  }
+}

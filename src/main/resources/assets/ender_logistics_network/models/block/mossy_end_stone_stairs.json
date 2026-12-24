@@ -1,0 +1,8 @@
+{
+    "textures":  {
+                     "bottom":  "ender_logistics_network:block/mossy_end_stone",
+                     "top":  "ender_logistics_network:block/mossy_end_stone",
+                     "side":  "ender_logistics_network:block/mossy_end_stone_stairs"
+                 },
+    "parent":  "minecraft:block/stairs"
+}

@@ -1,0 +1,43 @@
+---
+title: Ender Hopper and Linked Barrel
+icon: ender_logistics_network:ender_hopper
+related_items: ["ender_logistics_network:ender_hopper", "ender_logistics_network:linked_barrel"]
+---
+
+# Ender Hopper and Linked Barrel
+
+## Ender Hopper
+
+![Obsidian, Eye of Ender, hopper](@ender_logistics_network:recipe_ender_hopper){center width=150}
+
+Mine it with a stone pickaxe or better.
+
+### How it works
+
+- Shift + right-click it with an [Ender Pouch](ender_pouch.mdx) to create a channel. The hopper then uses the channel's 9 slots. Items already in the hopper move into the channel.
+- Without a channel it has the 5 slots of a normal hopper.
+- It acts every 2 ticks (a vanilla hopper: every 8) and picks up whole dropped stacks.
+- It works with inventories of other mods, and pipes can use it.
+- A redstone signal stops it.
+- While a linked hopper's channel holds items, the hopper keeps its chunk loaded. When the channel is empty, the chunk is released within about 5 seconds.
+
+![Ender Hopper window with channel ID](@ender_logistics_network:ender_hopper_gui){center width=220}
+
+> [!CAUTION]
+> Breaking a linked Ender Hopper drops everything in the channel on the ground and **deletes the channel**. All pouches and barrels of that channel lose the connection.
+
+## Linked Barrel
+
+The Linked Barrel shows the 9 slots of a channel, for example at your base while the hopper is at a farm.
+
+1. Place a vanilla barrel and leave it empty.
+2. Hold a **hopper-linked** pouch and Shift + right-click the barrel.
+
+The pouch is used up and the barrel becomes a Linked Barrel. Breaking it returns the barrel and the linked pouch; the items stay in the channel. Hoppers and pipes can put items in and take them out.
+
+> [!NOTE]
+> A Linked Barrel that was found in a structure and placed by hand has **no channel**. It works as an ordinary 9-slot container. Breaking it returns a barrel and its contents, without a pouch.
+
+![Supply: food that never runs out](@ender_logistics_network:hopper_supply_en){center width=380}
+
+![Unload: send ores home](@ender_logistics_network:hopper_unload_en){center width=380}

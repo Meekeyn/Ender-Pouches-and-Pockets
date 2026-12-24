@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "ender_logistics_network:ender_hopper",
+    "ender_logistics_network:binder_station",
+    "ender_logistics_network:cracked_end_stone_bricks",
+    "ender_logistics_network:cracked_end_stone_brick_slab",
+    "ender_logistics_network:cracked_end_stone_brick_wall",
+    "ender_logistics_network:cracked_end_stone_brick_stairs",
+    "ender_logistics_network:mossy_end_stone",
+    "ender_logistics_network:mossy_end_stone_slab",
+    "ender_logistics_network:mossy_end_stone_wall",
+    "ender_logistics_network:mossy_end_stone_stairs",
+    "ender_logistics_network:mossy_end_stone_bricks",
+    "ender_logistics_network:mossy_end_stone_brick_slab",
+    "ender_logistics_network:mossy_end_stone_brick_wall",
+    "ender_logistics_network:mossy_end_stone_brick_stairs"
+  ]
+}

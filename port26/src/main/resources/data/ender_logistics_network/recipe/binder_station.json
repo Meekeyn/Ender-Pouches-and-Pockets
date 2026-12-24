@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CEC",
+    "DTD",
+    "OIO"
+  ],
+  "key": {
+    "I": "minecraft:clock",
+    "O": "minecraft:obsidian",
+    "E": "minecraft:compass",
+    "C": "minecraft:crying_obsidian",
+    "D": "minecraft:diamond",
+    "T": "minecraft:crafting_table"
+  },
+  "result": {
+    "id": "ender_logistics_network:binder_station",
+    "count": 1
+  }
+}

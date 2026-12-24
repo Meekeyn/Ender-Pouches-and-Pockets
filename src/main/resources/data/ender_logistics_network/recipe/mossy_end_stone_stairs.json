@@ -1,0 +1,17 @@
+{
+  "key": {
+    "B": {
+      "item": "ender_logistics_network:mossy_end_stone"
+    }
+  },
+  "pattern": [
+    "B  ",
+    "BB ",
+    "BBB"
+  ],
+  "result": {
+    "count": 4,
+    "id": "ender_logistics_network:mossy_end_stone_stairs"
+  },
+  "type": "minecraft:crafting_shaped"
+}

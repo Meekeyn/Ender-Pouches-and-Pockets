@@ -1,0 +1,44 @@
+---
+title: Binder Station
+icon: ender_logistics_network:binder_station
+related_items: ["ender_logistics_network:binder_station"]
+---
+
+# Binder Station
+
+The station gives a channel to a pouch and copies it to other pouches.
+
+## Recipe
+
+![Crying obsidian, compass, diamonds, crafting table, obsidian, clock](@ender_logistics_network:recipe_binder_station){center width=150}
+
+Place the block and right-click it. Mine it with a stone pickaxe or better.
+
+![Station window with slots](@ender_logistics_network:binder_station_gui){center width=220}
+
+## Slots
+
+| Slot | Position | Purpose |
+| --- | --- | --- |
+| Bind | Left, top | The source pouch for **Bind ID** |
+| Copy input | Left, bottom | Pouches that receive the station's channel |
+| Output | Middle, bottom | The copied pouch |
+| Clear | Right | A linked pouch whose channel you want to remove |
+
+## Make a copy of a pouch
+
+1. Put the source pouch in the top-left slot and press **Bind ID**. A pouch without a channel gets a new one; a linked pouch gives its channel to the station.
+2. Put another pouch in the bottom-left slot. A linked copy appears in the output.
+3. Take the copy. The input pouch is used up.
+
+The station remembers the channel, so you can copy again later. A copy of a hopper-linked pouch is also hopper-linked and can make a Linked Barrel.
+
+> [!WARNING]
+> A pouch in the copy input loses whatever channel it had before.
+
+## Clear
+
+- With a linked pouch in the right slot, **Clear** removes the pouch's channel. The station keeps its ID.
+- With an empty right slot, or an already cleared pouch in it, **Clear** removes the station's ID.
+
+Breaking the station drops the items in it. The station's ID is not kept.

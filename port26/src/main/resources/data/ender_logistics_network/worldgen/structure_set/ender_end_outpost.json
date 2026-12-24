@@ -1,0 +1,22 @@
+{
+  "structures": [
+    {
+      "structure": "ender_logistics_network:ender_end_lager",
+      "weight": 1
+    },
+    {
+      "structure": "ender_logistics_network:ender_end_miner",
+      "weight": 1
+    },
+    {
+      "structure": "ender_logistics_network:ender_end_ruined",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 14,
+    "separation": 5,
+    "salt": 1738201304
+  }
+}

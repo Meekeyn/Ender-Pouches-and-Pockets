@@ -1,0 +1,28 @@
+{
+  "pools": [
+    {
+      "entries": [
+        {
+          "name": "ender_logistics_network:mossy_end_stone_slab",
+          "type": "minecraft:item",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "condition": {
+              "type": "minecraft:match_block",
+              "blocks": "ender_logistics_network:mossy_end_stone_slab",
+              "state": {
+                "type": "double"
+              }
+            },
+            "count": 2
+          }
+        }
+      ],
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      }
+    }
+  ],
+  "type": "minecraft:block"
+}

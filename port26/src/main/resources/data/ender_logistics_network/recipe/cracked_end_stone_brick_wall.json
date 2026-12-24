@@ -1,0 +1,14 @@
+{
+  "key": {
+    "B": "ender_logistics_network:cracked_end_stone_bricks"
+  },
+  "pattern": [
+    "BBB",
+    "BBB"
+  ],
+  "result": {
+    "count": 6,
+    "id": "ender_logistics_network:cracked_end_stone_brick_wall"
+  },
+  "type": "minecraft:crafting_shaped"
+}

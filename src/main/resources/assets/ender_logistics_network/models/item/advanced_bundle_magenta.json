@@ -1,0 +1,7 @@
+{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "ender_logistics_network:item/advanced_bundle_magenta",
+                     "layer1":  "ender_logistics_network:item/advanced_bundle_gold_outline"
+                 }
+}

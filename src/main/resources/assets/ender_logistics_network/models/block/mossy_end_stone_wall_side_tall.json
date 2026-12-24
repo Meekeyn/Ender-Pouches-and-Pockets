@@ -1,0 +1,81 @@
+{
+    "ambientocclusion":  false,
+    "textures":  {
+                     "top":  "ender_logistics_network:block/mossy_end_stone",
+                     "side":  "ender_logistics_network:block/mossy_end_stone_stairs",
+                     "particle":  "ender_logistics_network:block/mossy_end_stone"
+                 },
+    "elements":  [
+                     {
+                         "from":  [
+                                      5,
+                                      0,
+                                      0
+                                  ],
+                         "to":  [
+                                    11,
+                                    16,
+                                    8
+                                ],
+                         "faces":  {
+                                       "down":  {
+                                                    "uv":  [
+                                                               5,
+                                                               0,
+                                                               11,
+                                                               8
+                                                           ],
+                                                    "texture":  "#top",
+                                                    "cullface":  "down"
+                                                },
+                                       "up":  {
+                                                  "uv":  [
+                                                             5,
+                                                             0,
+                                                             11,
+                                                             8
+                                                         ],
+                                                  "texture":  "#top",
+                                                  "cullface":  "up"
+                                              },
+                                       "north":  {
+                                                     "uv":  [
+                                                                5,
+                                                                0,
+                                                                11,
+                                                                16
+                                                            ],
+                                                     "texture":  "#side",
+                                                     "cullface":  "north"
+                                                 },
+                                       "south":  {
+                                                     "uv":  [
+                                                                5,
+                                                                0,
+                                                                11,
+                                                                16
+                                                            ],
+                                                     "texture":  "#side"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               0,
+                                                               0,
+                                                               8,
+                                                               16
+                                                           ],
+                                                    "texture":  "#side"
+                                                },
+                                       "east":  {
+                                                    "uv":  [
+                                                               0,
+                                                               0,
+                                                               8,
+                                                               16
+                                                           ],
+                                                    "texture":  "#side"
+                                                }
+                                   }
+                     }
+                 ]
+}

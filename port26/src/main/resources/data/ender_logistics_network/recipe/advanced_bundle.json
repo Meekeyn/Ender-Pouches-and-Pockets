@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:leather",
+    "minecraft:ender_pearl",
+    "minecraft:string"
+  ],
+  "result": {
+    "id": "ender_logistics_network:advanced_bundle",
+    "count": 1
+  }
+}

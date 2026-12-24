@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "O O",
+    "OEO",
+    " H "
+  ],
+  "key": {
+    "O": "minecraft:obsidian",
+    "E": "minecraft:ender_eye",
+    "H": "minecraft:hopper"
+  },
+  "result": {
+    "id": "ender_logistics_network:ender_hopper",
+    "count": 1
+  }
+}

@@ -1,0 +1,15 @@
+﻿{
+  "type": "ender_logistics_network:add_item",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "minecraft:chests/ruined_portal"
+    },
+    {
+      "condition": "minecraft:random_chance",
+      "chance": 0.03
+    }
+  ],
+  "item": "ender_logistics_network:ender_pouch",
+  "count": 1
+}

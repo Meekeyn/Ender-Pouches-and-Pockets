@@ -1,0 +1,6 @@
+{
+    "model":  {
+                  "type":  "minecraft:model",
+                  "model":  "ender_logistics_network:item/advanced_bundle_orange"
+              }
+}

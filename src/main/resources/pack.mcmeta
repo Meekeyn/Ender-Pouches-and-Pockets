@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "description": "Adds a compact Ender-based item transport system. Ender Pouches linked to the same channel share one inventory, enabling easy long-distance item transfer and automation.",
+    "pack_format": 15
+  }
+}

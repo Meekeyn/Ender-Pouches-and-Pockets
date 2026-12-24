@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "entries": [
+    "ender_logistics_network:ender_pouch_from_enderman",
+    "ender_logistics_network:ender_pouch_from_village",
+    "ender_logistics_network:ender_pouch_from_ruined_portal",
+    "ender_logistics_network:ender_pouch_from_stronghold"
+  ]
+}

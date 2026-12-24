@@ -1,0 +1,26 @@
+{
+  "structures": [
+    {
+      "structure": "ender_logistics_network:ruined_temple",
+      "weight": 3
+    },
+    {
+      "structure": "ender_logistics_network:ruined_tower",
+      "weight": 3
+    },
+    {
+      "structure": "ender_logistics_network:ender_oasis",
+      "weight": 2
+    },
+    {
+      "structure": "ender_logistics_network:treasure_vault",
+      "weight": 2
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 16,
+    "separation": 4,
+    "salt": 1738201320
+  }
+}

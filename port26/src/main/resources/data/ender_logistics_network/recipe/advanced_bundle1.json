@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:ender_pearl",
+    "minecraft:bundle"
+  ],
+  "result": {
+    "id": "ender_logistics_network:advanced_bundle",
+    "count": 1
+  }
+}

@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "wall":  "ender_logistics_network:block/mossy_end_stone"
+                 },
+    "parent":  "minecraft:block/wall_inventory"
+}

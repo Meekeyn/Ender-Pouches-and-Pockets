@@ -1,0 +1,8 @@
+{
+    "textures":  {
+                     "bottom":  "ender_logistics_network:block/cracked_end_stone_bricks",
+                     "top":  "ender_logistics_network:block/cracked_end_stone_bricks",
+                     "side":  "ender_logistics_network:block/cracked_end_stone_bricks_stairs"
+                 },
+    "parent":  "minecraft:block/inner_stairs"
+}

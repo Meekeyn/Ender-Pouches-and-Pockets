@@ -1,0 +1,15 @@
+{
+  "type": "ender_logistics_network:add_item",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "minecraft:entities/enderman"
+    },
+    {
+      "condition": "minecraft:random_chance",
+      "chance": 0.005
+    }
+  ],
+  "item": "ender_logistics_network:ender_pouch",
+  "count": 1
+}

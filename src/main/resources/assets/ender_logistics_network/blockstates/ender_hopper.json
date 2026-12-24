@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "ender_logistics_network:block/ender_hopper"
+    },
+    "facing=north": {
+      "model": "ender_logistics_network:block/ender_hopper_side"
+    },
+    "facing=south": {
+      "model": "ender_logistics_network:block/ender_hopper_side",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ender_logistics_network:block/ender_hopper_side",
+      "y": 270
+    },
+    "facing=east": {
+      "model": "ender_logistics_network:block/ender_hopper_side",
+      "y": 90
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "ingredients": [
+    "minecraft:end_stone_bricks",
+    "minecraft:vine"
+  ],
+  "result": {
+    "id": "ender_logistics_network:mossy_end_stone_bricks"
+  },
+  "type": "minecraft:crafting_shapeless"
+}
