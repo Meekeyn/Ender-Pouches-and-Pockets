@@ -1,0 +1,44 @@
+---
+title: Station de liaison
+icon: ender_logistics_network:binder_station
+related_items: ["ender_logistics_network:binder_station"]
+---
+
+# Station de liaison
+
+La station donne un canal à une bourse et le copie vers d'autres bourses.
+
+## Recette
+
+![Obsidienne pleureuse, boussole, diamants, établi, obsidienne, horloge](@ender_logistics_network:recipe_binder_station){center width=150}
+
+Posez le bloc et faites un clic droit. Minez-le avec une pioche en pierre ou mieux.
+
+![Fenêtre de la station et ses emplacements](@ender_logistics_network:binder_station_gui){center width=220}
+
+## Emplacements
+
+| Emplacement | Position | Rôle |
+| --- | --- | --- |
+| Liaison | En haut à gauche | La bourse source pour **Lier l'ID** |
+| Entrée de copie | En bas à gauche | Les bourses qui reçoivent le canal de la station |
+| Sortie | En bas au milieu | La bourse copiée |
+| Effacement | À droite | Une bourse liée dont vous voulez retirer le canal |
+
+## Copier une bourse
+
+1. Placez la bourse source en haut à gauche et appuyez sur **Lier l'ID**. Une bourse sans canal en reçoit un nouveau ; une bourse liée donne son canal à la station.
+2. Placez une autre bourse en bas à gauche. Une copie liée apparaît dans la sortie.
+3. Prenez la copie. La bourse placée en entrée est consommée.
+
+La station mémorise le canal, vous pouvez donc copier à nouveau plus tard. La copie d'une bourse liée à un entonnoir l'est aussi et peut créer un tonneau lié.
+
+> [!WARNING]
+> Une bourse placée en entrée de copie perd le canal qu'elle avait.
+
+## Effacer
+
+- Avec une bourse liée à droite, **Effacer** retire le canal de la bourse. La station garde son ID.
+- Avec l'emplacement de droite vide, ou occupé par une bourse déjà effacée, **Effacer** retire l'ID de la station.
+
+Casser la station fait tomber les objets qu'elle contient. L'ID de la station n'est pas conservé.

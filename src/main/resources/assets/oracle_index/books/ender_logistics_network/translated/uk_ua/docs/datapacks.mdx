@@ -1,0 +1,66 @@
+---
+title: Набори даних
+icon: minecraft:chest
+---
+
+# Набори даних
+
+Набір даних кладуть у `<world>/datapacks/`, він використовує `pack_format` 48 і застосовується командою `/reload` (зміни структур потребують перезапуску світу). Щоб замінити файл мода, використайте в наборі той самий шлях.
+
+## Прибрати рецепт
+
+```json data/ender_logistics_network/recipe/ender_hopper.json
+{
+  "neoforge:conditions": [ { "type": "neoforge:false" } ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [ { "item": "minecraft:stick" } ],
+  "result": { "id": "minecraft:stick" }
+}
+```
+
+## Змінити здобич структур
+
+Замініть файл у `data/ender_logistics_network/loot_table/`:
+
+| Файл | Де використовується |
+| --- | --- |
+| `chests/ruined_temple_treasure`, `_surface_chest`, `_barrel` | Руїни храму |
+| `archaeology/ruined_temple` | Підозрілий пісок |
+| `chests/ruined_tower_chest`, `_barrel` | Зруйнована вежа |
+| `chests/ender_oasis_barrel` | Ендер-оаза |
+| `chests/treasure_vault_barrel` | Скарбниця |
+| `chests/ender_end_junk` | Споруди в Енді |
+
+## Вимкнути структуру
+
+Замініть список її біомів на порожній. Теги: `ruined_temple`, `ruined_tower`, `ender_oasis`, `treasure_vault`, `ender_end_outpost` (усі три споруди Енду).
+
+```json data/ender_logistics_network/tags/worldgen/biome/has_structure/ruined_temple.json
+{ "replace": true, "values": [] }
+```
+
+Частота появи задається в `data/ender_logistics_network/worldgen/structure_set/` (`spacing`, `separation`).
+
+## Модифікатори здобичі
+
+Мод додає ендер-мішечок у ванільну здобич глобальними модифікаторами NeoForge. Його тип `ender_logistics_network:add_item` додає один фіксований предмет: `conditions`, `item`, `count` (за замовчуванням 1).
+
+```json data/ender_logistics_network/loot_modifiers/ender_pouch_from_enderman.json
+{
+  "type": "ender_logistics_network:add_item",
+  "conditions": [
+    { "condition": "neoforge:loot_table_id", "loot_table_id": "minecraft:entities/enderman" },
+    { "condition": "minecraft:random_chance", "chance": 0.05 }
+  ],
+  "item": "ender_logistics_network:ender_pouch",
+  "count": 1
+}
+```
+
+Це піднімає шанс випадіння з ендермена з 0,5% до 5%. Поставте `chance` 0, щоб вимкнути. Файли: `ender_pouch_from_` + `enderman`, `village`, `ruined_portal`, `stronghold`.
+
+Власний новий модифікатор треба вписати в `data/neoforge/loot_modifiers/global_loot_modifiers.json` з `"replace": false`.
+
+## Curios
+
+Тег предметів `curios:pouch` перелічує, що можна покласти в слот мішечка. Сам слот описано в `data/ender_logistics_network/curios/slots/pouch.json`.

@@ -1,0 +1,43 @@
+---
+title: Entonnoir de l'Ender et tonneau lié
+icon: ender_logistics_network:ender_hopper
+related_items: ["ender_logistics_network:ender_hopper", "ender_logistics_network:linked_barrel"]
+---
+
+# Entonnoir de l'Ender et tonneau lié
+
+## Entonnoir de l'Ender
+
+![Obsidienne, œil de l'Ender, entonnoir](@ender_logistics_network:recipe_ender_hopper){center width=150}
+
+Minez-le avec une pioche en pierre ou mieux.
+
+### Fonctionnement
+
+- Accroupi + clic droit dessus avec une [Bourse de l'Ender](ender_pouch.mdx) pour créer un canal. L'entonnoir utilise alors les 9 emplacements du canal. Les objets déjà présents passent dans le canal.
+- Sans canal, il a les 5 emplacements d'un entonnoir normal.
+- Il agit toutes les 2 ticks (un entonnoir vanilla : toutes les 8) et ramasse des piles entières au sol.
+- Il fonctionne avec les inventaires d'autres mods, et les tuyaux peuvent l'utiliser.
+- Un signal de redstone l'arrête.
+- Tant que le canal d'un entonnoir lié contient des objets, l'entonnoir garde son chunk chargé. Quand le canal est vide, le chunk est libéré en environ 5 secondes.
+
+![Fenêtre de l'Entonnoir de l'Ender avec l'ID du canal](@ender_logistics_network:ender_hopper_gui){center width=220}
+
+> [!CAUTION]
+> Casser un Entonnoir de l'Ender lié fait tomber tout le contenu du canal au sol et **supprime le canal**. Toutes les bourses et tous les tonneaux de ce canal perdent la connexion.
+
+## Tonneau lié
+
+Le tonneau lié affiche les 9 emplacements d'un canal, par exemple à votre base pendant que l'entonnoir est dans une ferme.
+
+1. Posez un tonneau vanilla et laissez-le vide.
+2. Tenez une bourse **liée à un entonnoir** et faites Accroupi + clic droit sur le tonneau.
+
+La bourse est consommée et le tonneau devient un tonneau lié. Le casser rend le tonneau et la bourse liée ; les objets restent dans le canal. Les entonnoirs et les tuyaux peuvent y déposer et retirer des objets.
+
+> [!NOTE]
+> Un tonneau lié trouvé dans une structure et posé à la main **n'a pas de canal**. Il fonctionne comme un conteneur ordinaire de 9 emplacements. Le casser rend un tonneau et son contenu, sans bourse.
+
+![Ravitaillement : de la nourriture sans fin](@ender_logistics_network:hopper_supply_fr_fr){center width=380}
+
+![Déchargement : les minerais à la maison](@ender_logistics_network:hopper_unload_fr_fr){center width=380}

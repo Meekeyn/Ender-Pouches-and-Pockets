@@ -1,0 +1,63 @@
+---
+title: Configuración
+icon: minecraft:comparator
+---
+
+# Configuración
+
+## Dónde cambiarla
+
+- En el juego: **Mods → Ender Pouches & Pockets → Config**.
+- Archivo: `config/ender_logistics_network-common.toml`.
+
+> [!IMPORTANT]
+> En un servidor, edita el archivo **del servidor**. La pantalla del juego solo cambia el archivo de tu equipo, y el archivo no se envía del servidor a los jugadores. Mantén ambos iguales.
+
+![Pantalla de configuración](@ender_logistics_network:config_general){center width=200}
+
+## Valores por defecto
+
+```toml ender_logistics_network-common.toml
+curiosPouchKeepOnDeath = true
+advancedBundleCapacity = 64
+advancedBundleMode = "DEFAULT"
+advancedBundleEnabled = true
+linkedBarrelEnabled = true
+woodenHopperEnabled = true
+enderHopperEnabled = true
+enderHopperFunctionEnabled = true
+binderStationPouchCreationEnabled = true
+enderPouchChestEnabled = true
+```
+
+## Bolsa mejorada
+
+| Opción | Valores | Efecto |
+| --- | --- | --- |
+| `advancedBundleCapacity` | 1–256, por defecto 64 | Cuántos objetos caben. Los botones `-` y `+` cambian de 16 en 16, o escribe un número. Al bajarlo se conserva lo que ya hay dentro. |
+| `advancedBundleMode` | `DEFAULT`, `VANILLA_UNSTACKABLES` | Qué objetos se admiten, ver [Bolsa mejorada](advanced_bundle.mdx) |
+| `advancedBundleEnabled` | por defecto true | `false`: la bolsa no se puede usar. El contenido permanece hasta que la vuelvas a activar. |
+
+## Tolvas y barril
+
+| Opción | Efecto de `false` |
+| --- | --- |
+| `enderHopperEnabled` | No se pueden colocar Tolvas de Ender. También pone en `false` las dos opciones siguientes. |
+| `enderHopperFunctionEnabled` | Las Tolvas de Ender dejan de mover objetos y no se pueden enlazar bolsas. También pone `linkedBarrelEnabled` en `false`. |
+| `linkedBarrelEnabled` | Los barriles no se pueden convertir en barriles enlazados y el objeto barril no se puede colocar |
+| `woodenHopperEnabled` | No se pueden colocar tolvas de madera. Las ya colocadas funcionan. |
+
+> [!NOTE]
+> Volver a activar `enderHopperEnabled` no restaura las opciones dependientes. Actívalas tú.
+
+## Bolsa y estación
+
+| Opción | Efecto |
+| --- | --- |
+| `enderPouchChestEnabled` | `false`: una bolsa sin enlazar no abre el cofre de Ender. Los canales siguen funcionando. |
+| `binderStationPouchCreationEnabled` | `false`: la estación no puede enlazar ni copiar. **Borrar** sigue funcionando. |
+| `curiosPouchKeepOnDeath` | `true`: la bolsa de la ranura Curios se conserva al morir. `false`: se aplican las reglas habituales de Curios. |
+
+## Lo que «desactivado» no hace
+
+Las opciones `...Enabled` no eliminan recetas ni botín. Un objeto desactivado todavía se puede fabricar y encontrar. Para quitarlo del todo, usa además un [paquete de datos](datapacks.mdx).

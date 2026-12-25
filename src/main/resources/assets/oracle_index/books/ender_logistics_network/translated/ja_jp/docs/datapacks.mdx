@@ -1,0 +1,66 @@
+---
+title: データパック
+icon: minecraft:chest
+---
+
+# データパック
+
+データパックは `<world>/datapacks/` に置き、`pack_format` 48を使用して `/reload` で反映します（構造物の変更にはワールドの再起動が必要）。Modのファイルを上書きするには、パック内で同じパスを使います。
+
+## レシピを削除する
+
+```json data/ender_logistics_network/recipe/ender_hopper.json
+{
+  "neoforge:conditions": [ { "type": "neoforge:false" } ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [ { "item": "minecraft:stick" } ],
+  "result": { "id": "minecraft:stick" }
+}
+```
+
+## 構造物の戦利品を変更する
+
+`data/ender_logistics_network/loot_table/` 内のファイルを上書きします：
+
+| ファイル | 使用先 |
+| --- | --- |
+| `chests/ruined_temple_treasure`, `_surface_chest`, `_barrel` | 寺院の廃墟 |
+| `archaeology/ruined_temple` | 怪しげな砂 |
+| `chests/ruined_tower_chest`, `_barrel` | 崩れた塔 |
+| `chests/ender_oasis_barrel` | エンダーオアシス |
+| `chests/treasure_vault_barrel` | 宝物庫 |
+| `chests/ender_end_junk` | ジ・エンドの拠点 |
+
+## 構造物を無効にする
+
+バイオーム一覧を空にします。タグ：`ruined_temple`、`ruined_tower`、`ender_oasis`、`treasure_vault`、`ender_end_outpost`（ジ・エンドの3つすべて）。
+
+```json data/ender_logistics_network/tags/worldgen/biome/has_structure/ruined_temple.json
+{ "replace": true, "values": [] }
+```
+
+出現頻度は `data/ender_logistics_network/worldgen/structure_set/`（`spacing`、`separation`）で設定します。
+
+## 戦利品モディファイア
+
+このModはNeoForgeのグローバル戦利品モディファイアで、バニラの戦利品にエンダーポーチを追加します。タイプ `ender_logistics_network:add_item` は固定アイテムを1種類追加します：`conditions`、`item`、`count`（初期値1）。
+
+```json data/ender_logistics_network/loot_modifiers/ender_pouch_from_enderman.json
+{
+  "type": "ender_logistics_network:add_item",
+  "conditions": [
+    { "condition": "neoforge:loot_table_id", "loot_table_id": "minecraft:entities/enderman" },
+    { "condition": "minecraft:random_chance", "chance": 0.05 }
+  ],
+  "item": "ender_logistics_network:ender_pouch",
+  "count": 1
+}
+```
+
+これでエンダーマンのドロップ率が0.5%から5%に上がります。`chance` を0にすると無効になります。ファイル：`ender_pouch_from_` + `enderman`、`village`、`ruined_portal`、`stronghold`。
+
+独自のモディファイアを追加する場合は、`data/neoforge/loot_modifiers/global_loot_modifiers.json` に `"replace": false` で記載してください。
+
+## Curios
+
+アイテムタグ `curios:pouch` がポーチスロットに入るものを定義します。スロット自体は `data/ender_logistics_network/curios/slots/pouch.json` にあります。

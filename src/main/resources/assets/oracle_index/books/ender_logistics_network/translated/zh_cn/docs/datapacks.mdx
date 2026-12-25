@@ -1,0 +1,66 @@
+---
+title: 数据包
+icon: minecraft:chest
+---
+
+# 数据包
+
+数据包放在 `<world>/datapacks/` 中，使用 `pack_format` 48，用 `/reload` 生效（结构改动需要重启世界）。要覆盖模组的文件，在你的数据包中使用相同路径。
+
+## 移除配方
+
+```json data/ender_logistics_network/recipe/ender_hopper.json
+{
+  "neoforge:conditions": [ { "type": "neoforge:false" } ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [ { "item": "minecraft:stick" } ],
+  "result": { "id": "minecraft:stick" }
+}
+```
+
+## 修改结构战利品
+
+覆盖 `data/ender_logistics_network/loot_table/` 中的文件：
+
+| 文件 | 用于 |
+| --- | --- |
+| `chests/ruined_temple_treasure`, `_surface_chest`, `_barrel` | 神殿废墟 |
+| `archaeology/ruined_temple` | 可疑的沙子 |
+| `chests/ruined_tower_chest`, `_barrel` | 破败高塔 |
+| `chests/ender_oasis_barrel` | 末影绿洲 |
+| `chests/treasure_vault_barrel` | 宝库 |
+| `chests/ender_end_junk` | 末地据点 |
+
+## 关闭结构
+
+将其生物群系列表替换为空列表。标签：`ruined_temple`、`ruined_tower`、`ender_oasis`、`treasure_vault`、`ender_end_outpost`（三个末地建筑全部）。
+
+```json data/ender_logistics_network/tags/worldgen/biome/has_structure/ruined_temple.json
+{ "replace": true, "values": [] }
+```
+
+生成频率在 `data/ender_logistics_network/worldgen/structure_set/`（`spacing`、`separation`）中设置。
+
+## 战利品修改器
+
+本模组通过 NeoForge 全局战利品修改器把末影袋加入原版战利品。类型 `ender_logistics_network:add_item` 添加一个固定物品：`conditions`、`item`、`count`（默认 1）。
+
+```json data/ender_logistics_network/loot_modifiers/ender_pouch_from_enderman.json
+{
+  "type": "ender_logistics_network:add_item",
+  "conditions": [
+    { "condition": "neoforge:loot_table_id", "loot_table_id": "minecraft:entities/enderman" },
+    { "condition": "minecraft:random_chance", "chance": 0.05 }
+  ],
+  "item": "ender_logistics_network:ender_pouch",
+  "count": 1
+}
+```
+
+这会把末影人的掉落率从 0.5% 提高到 5%。将 `chance` 设为 0 即可关闭。文件：`ender_pouch_from_` + `enderman`、`village`、`ruined_portal`、`stronghold`。
+
+自己新增的修改器必须列入 `data/neoforge/loot_modifiers/global_loot_modifiers.json`，并设置 `"replace": false`。
+
+## Curios
+
+物品标签 `curios:pouch` 列出可放入袋子饰品栏的物品。饰品栏本身定义在 `data/ender_logistics_network/curios/slots/pouch.json`。

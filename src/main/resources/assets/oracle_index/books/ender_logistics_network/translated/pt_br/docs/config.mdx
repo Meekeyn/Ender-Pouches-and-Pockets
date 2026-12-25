@@ -1,0 +1,63 @@
+---
+title: Configuração
+icon: minecraft:comparator
+---
+
+# Configuração
+
+## Onde alterar
+
+- No jogo: **Mods → Ender Pouches & Pockets → Config**.
+- Arquivo: `config/ender_logistics_network-common.toml`.
+
+> [!IMPORTANT]
+> Em um servidor, edite o arquivo **do servidor**. A tela do jogo muda só o arquivo do seu computador, e o arquivo não é enviado do servidor aos jogadores. Mantenha os dois iguais.
+
+![Tela de configuração](@ender_logistics_network:config_general){center width=200}
+
+## Valores padrão
+
+```toml ender_logistics_network-common.toml
+curiosPouchKeepOnDeath = true
+advancedBundleCapacity = 64
+advancedBundleMode = "DEFAULT"
+advancedBundleEnabled = true
+linkedBarrelEnabled = true
+woodenHopperEnabled = true
+enderHopperEnabled = true
+enderHopperFunctionEnabled = true
+binderStationPouchCreationEnabled = true
+enderPouchChestEnabled = true
+```
+
+## Bolsa avançada
+
+| Opção | Valores | Efeito |
+| --- | --- | --- |
+| `advancedBundleCapacity` | 1–256, padrão 64 | Quantos itens cabem. Os botões `-` e `+` mudam de 16 em 16, ou digite um número. Diminuir mantém os itens que já estão dentro. |
+| `advancedBundleMode` | `DEFAULT`, `VANILLA_UNSTACKABLES` | Quais itens são aceitos, veja [Bolsa avançada](advanced_bundle.mdx) |
+| `advancedBundleEnabled` | padrão true | `false`: a bolsa não pode ser usada. Os itens ficam até você ativar de novo. |
+
+## Funis e barril
+
+| Opção | Efeito de `false` |
+| --- | --- |
+| `enderHopperEnabled` | Funis do Ender não podem ser colocados. Também força as duas opções abaixo para `false`. |
+| `enderHopperFunctionEnabled` | Funis do Ender param de mover itens e não se pode vincular bolsas a eles. Também força `linkedBarrelEnabled` para `false`. |
+| `linkedBarrelEnabled` | Barris não podem virar barris vinculados, e o item barril não pode ser colocado |
+| `woodenHopperEnabled` | Funis de madeira não podem ser colocados. Os já colocados funcionam. |
+
+> [!NOTE]
+> Reativar `enderHopperEnabled` não restaura as opções dependentes. Ative-as você mesmo.
+
+## Bolsa e estação
+
+| Opção | Efeito |
+| --- | --- |
+| `enderPouchChestEnabled` | `false`: uma bolsa sem vínculo não abre o baú do Ender. Os canais continuam funcionando. |
+| `binderStationPouchCreationEnabled` | `false`: a estação não vincula nem copia. **Limpar** continua funcionando. |
+| `curiosPouchKeepOnDeath` | `true`: a bolsa no espaço do Curios permanece após a morte. `false`: valem as regras normais do Curios. |
+
+## O que "desativado" não faz
+
+As opções `...Enabled` não removem receitas nem saque. Um item desativado ainda pode ser fabricado e encontrado. Para removê-lo por completo, use também um [pacote de dados](datapacks.mdx).

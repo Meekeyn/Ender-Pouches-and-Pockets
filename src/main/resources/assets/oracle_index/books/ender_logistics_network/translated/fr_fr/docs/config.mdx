@@ -1,0 +1,63 @@
+---
+title: Configuration
+icon: minecraft:comparator
+---
+
+# Configuration
+
+## Où la modifier
+
+- En jeu : **Mods → Ender Pouches & Pockets → Config**.
+- Fichier : `config/ender_logistics_network-common.toml`.
+
+> [!IMPORTANT]
+> Sur un serveur, modifiez le fichier **du serveur**. L'écran en jeu ne change que le fichier de votre ordinateur, et il n'est pas envoyé du serveur aux joueurs. Gardez les deux identiques.
+
+![Écran de configuration](@ender_logistics_network:config_general){center width=200}
+
+## Valeurs par défaut
+
+```toml ender_logistics_network-common.toml
+curiosPouchKeepOnDeath = true
+advancedBundleCapacity = 64
+advancedBundleMode = "DEFAULT"
+advancedBundleEnabled = true
+linkedBarrelEnabled = true
+woodenHopperEnabled = true
+enderHopperEnabled = true
+enderHopperFunctionEnabled = true
+binderStationPouchCreationEnabled = true
+enderPouchChestEnabled = true
+```
+
+## Bourse améliorée
+
+| Option | Valeurs | Effet |
+| --- | --- | --- |
+| `advancedBundleCapacity` | 1–256, 64 par défaut | Nombre d'objets possibles. Les boutons `-` et `+` avancent de 16, ou saisissez un nombre. Le réduire conserve le contenu déjà présent. |
+| `advancedBundleMode` | `DEFAULT`, `VANILLA_UNSTACKABLES` | Objets acceptés, voir [Bourse améliorée](advanced_bundle.mdx) |
+| `advancedBundleEnabled` | true par défaut | `false` : la bourse est inutilisable. Le contenu reste jusqu'à sa réactivation. |
+
+## Entonnoirs et tonneau
+
+| Option | Effet de `false` |
+| --- | --- |
+| `enderHopperEnabled` | Les Entonnoirs de l'Ender ne peuvent pas être posés. Met aussi les deux options suivantes à `false`. |
+| `enderHopperFunctionEnabled` | Les Entonnoirs de l'Ender ne déplacent plus d'objets et on ne peut plus y lier de bourse. Met aussi `linkedBarrelEnabled` à `false`. |
+| `linkedBarrelEnabled` | Les tonneaux ne peuvent plus devenir des tonneaux liés et l'objet tonneau ne peut pas être posé |
+| `woodenHopperEnabled` | Les entonnoirs en bois ne peuvent pas être posés. Ceux déjà posés fonctionnent. |
+
+> [!NOTE]
+> Réactiver `enderHopperEnabled` ne rétablit pas les options dépendantes. Réactivez-les vous-même.
+
+## Bourse et station
+
+| Option | Effet |
+| --- | --- |
+| `enderPouchChestEnabled` | `false` : une bourse non liée n'ouvre pas le coffre de l'Ender. Les canaux fonctionnent toujours. |
+| `binderStationPouchCreationEnabled` | `false` : la station ne peut ni lier ni copier. **Effacer** fonctionne toujours. |
+| `curiosPouchKeepOnDeath` | `true` : la bourse de l'emplacement Curios reste après la mort. `false` : les règles habituelles de Curios s'appliquent. |
+
+## Ce que « désactivé » ne fait pas
+
+Les options `...Enabled` ne retirent ni les recettes ni le butin. Un objet désactivé peut toujours être fabriqué et trouvé. Pour le supprimer complètement, utilisez aussi un [pack de données](datapacks.mdx).

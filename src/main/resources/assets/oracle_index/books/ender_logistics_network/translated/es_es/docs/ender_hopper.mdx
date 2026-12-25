@@ -1,0 +1,43 @@
+---
+title: Tolva de Ender y barril enlazado
+icon: ender_logistics_network:ender_hopper
+related_items: ["ender_logistics_network:ender_hopper", "ender_logistics_network:linked_barrel"]
+---
+
+# Tolva de Ender y barril enlazado
+
+## Tolva de Ender
+
+![Obsidiana, ojo de Ender, tolva](@ender_logistics_network:recipe_ender_hopper){center width=150}
+
+Pícala con un pico de piedra o mejor.
+
+### Cómo funciona
+
+- Agáchate + clic derecho sobre ella con una [Bolsa de Ender](ender_pouch.mdx) para crear un canal. La tolva usa entonces las 9 ranuras del canal. Los objetos que ya tenía pasan al canal.
+- Sin canal tiene las 5 ranuras de una tolva normal.
+- Actúa cada 2 ticks (una tolva vanilla: cada 8) y recoge pilas enteras del suelo.
+- Funciona con inventarios de otros mods, y las tuberías pueden usarla.
+- Una señal de redstone la detiene.
+- Mientras el canal de una tolva enlazada tenga objetos, la tolva mantiene cargado su chunk. Cuando el canal se vacía, el chunk se libera en unos 5 segundos.
+
+![Ventana de la Tolva de Ender con el ID del canal](@ender_logistics_network:ender_hopper_gui){center width=220}
+
+> [!CAUTION]
+> Romper una Tolva de Ender enlazada tira al suelo todo el contenido del canal y **borra el canal**. Todas las bolsas y barriles de ese canal pierden la conexión.
+
+## Barril enlazado
+
+El barril enlazado muestra las 9 ranuras de un canal, por ejemplo en tu base mientras la tolva está en una granja.
+
+1. Coloca un barril vanilla y déjalo vacío.
+2. Sujeta una bolsa **enlazada a una tolva** y haz Agacharse + clic derecho sobre el barril.
+
+La bolsa se consume y el barril pasa a ser un barril enlazado. Al romperlo recuperas el barril y la bolsa enlazada; los objetos siguen en el canal. Tolvas y tuberías pueden meter y sacar objetos.
+
+> [!NOTE]
+> Un barril enlazado encontrado en una estructura y colocado a mano **no tiene canal**. Funciona como un contenedor normal de 9 ranuras. Al romperlo recuperas un barril y su contenido, sin bolsa.
+
+![Suministro: comida que nunca falta](@ender_logistics_network:hopper_supply_es_es){center width=380}
+
+![Descarga: envía los minerales a casa](@ender_logistics_network:hopper_unload_es_es){center width=380}

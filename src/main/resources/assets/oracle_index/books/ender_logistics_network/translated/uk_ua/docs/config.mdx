@@ -1,0 +1,63 @@
+---
+title: Налаштування
+icon: minecraft:comparator
+---
+
+# Налаштування
+
+## Де змінювати
+
+- У грі: **Моди → Ender Pouches & Pockets → Налаштування**.
+- Файл: `config/ender_logistics_network-common.toml`.
+
+> [!IMPORTANT]
+> На сервері редагуйте файл **сервера**. Екран у грі змінює лише файл на вашому комп'ютері, і він не передається з сервера гравцям. Тримайте обидва однаковими.
+
+![Екран налаштувань](@ender_logistics_network:config_general){center width=200}
+
+## Значення за замовчуванням
+
+```toml ender_logistics_network-common.toml
+curiosPouchKeepOnDeath = true
+advancedBundleCapacity = 64
+advancedBundleMode = "DEFAULT"
+advancedBundleEnabled = true
+linkedBarrelEnabled = true
+woodenHopperEnabled = true
+enderHopperEnabled = true
+enderHopperFunctionEnabled = true
+binderStationPouchCreationEnabled = true
+enderPouchChestEnabled = true
+```
+
+## Покращений мішечок
+
+| Параметр | Значення | Дія |
+| --- | --- | --- |
+| `advancedBundleCapacity` | 1–256, за замовчуванням 64 | Скільки предметів вміщується. Кнопки `-` і `+` змінюють на 16, або введіть число. Зменшення не видаляє вже покладене. |
+| `advancedBundleMode` | `DEFAULT`, `VANILLA_UNSTACKABLES` | Які предмети приймаються, див. [Покращений мішечок](advanced_bundle.mdx) |
+| `advancedBundleEnabled` | за замовчуванням true | `false`: мішечком не можна користуватися. Вміст лишається, доки ви не ввімкнете його знову. |
+
+## Воронки та бочка
+
+| Параметр | Що робить `false` |
+| --- | --- |
+| `enderHopperEnabled` | Ендер-воронки не можна поставити. Також примусово вимикає два параметри нижче. |
+| `enderHopperFunctionEnabled` | Ендер-воронки не переносять предмети, мішечки до них не прив'язуються. Також вимикає `linkedBarrelEnabled`. |
+| `linkedBarrelEnabled` | Бочки не можна перетворити на прив'язані, а предмет бочки не можна поставити |
+| `woodenHopperEnabled` | Дерев'яні воронки не можна поставити. Уже встановлені працюють. |
+
+> [!NOTE]
+> Повторне ввімкнення `enderHopperEnabled` не повертає залежні параметри. Увімкніть їх самі.
+
+## Мішечок і станція
+
+| Параметр | Дія |
+| --- | --- |
+| `enderPouchChestEnabled` | `false`: неприв'язаний мішечок не відкриває ендер-скриню. Канали працюють. |
+| `binderStationPouchCreationEnabled` | `false`: станція не прив'язує і не копіює. **Очистити** працює. |
+| `curiosPouchKeepOnDeath` | `true`: мішечок у слоті Curios лишається після смерті. `false`: діють звичайні правила Curios. |
+
+## Чого не робить «вимкнено»
+
+Параметри `...Enabled` не прибирають рецепти та здобич. Вимкнений предмет усе одно можна створити й знайти. Щоб прибрати його повністю, використайте також [набір даних](datapacks.mdx).

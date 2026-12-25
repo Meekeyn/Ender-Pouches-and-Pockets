@@ -1,0 +1,63 @@
+---
+title: 設定
+icon: minecraft:comparator
+---
+
+# 設定
+
+## 変更する場所
+
+- ゲーム内：**Mods → Ender Pouches & Pockets → Config**
+- ファイル：`config/ender_logistics_network-common.toml`
+
+> [!IMPORTANT]
+> サーバーでは**サーバー側**のファイルを編集してください。ゲーム内の画面は自分のPCのファイルしか変更せず、ファイルはサーバーからプレイヤーへ送られません。両方を同じ内容にしてください。
+
+![設定画面](@ender_logistics_network:config_general){center width=200}
+
+## 初期値
+
+```toml ender_logistics_network-common.toml
+curiosPouchKeepOnDeath = true
+advancedBundleCapacity = 64
+advancedBundleMode = "DEFAULT"
+advancedBundleEnabled = true
+linkedBarrelEnabled = true
+woodenHopperEnabled = true
+enderHopperEnabled = true
+enderHopperFunctionEnabled = true
+binderStationPouchCreationEnabled = true
+enderPouchChestEnabled = true
+```
+
+## 強化ポーチ
+
+| 項目 | 値 | 効果 |
+| --- | --- | --- |
+| `advancedBundleCapacity` | 1～256、初期値64 | 入る個数。`-` と `+` は16ずつ変化し、数値入力もできます。下げても中のアイテムは残ります。 |
+| `advancedBundleMode` | `DEFAULT`、`VANILLA_UNSTACKABLES` | 収納できるアイテム。[強化ポーチ](advanced_bundle.mdx)を参照 |
+| `advancedBundleEnabled` | 初期値true | `false`：ポーチは使えません。再び有効にするまで中身は残ります。 |
+
+## ホッパーと樽
+
+| 項目 | `false` の効果 |
+| --- | --- |
+| `enderHopperEnabled` | エンダーホッパーを設置できません。下の2項目も `false` になります。 |
+| `enderHopperFunctionEnabled` | エンダーホッパーがアイテムを運ばず、ポーチもリンクできません。`linkedBarrelEnabled` も `false` になります。 |
+| `linkedBarrelEnabled` | 樽をリンクされた樽にできず、樽アイテムも設置できません |
+| `woodenHopperEnabled` | 木のホッパーを設置できません。設置済みのものは動作します。 |
+
+> [!NOTE]
+> `enderHopperEnabled` を戻しても、連動した項目は戻りません。自分で有効にしてください。
+
+## ポーチとステーション
+
+| 項目 | 効果 |
+| --- | --- |
+| `enderPouchChestEnabled` | `false`：未リンクのポーチでエンダーチェストが開きません。チャンネルは使えます。 |
+| `binderStationPouchCreationEnabled` | `false`：ステーションでリンクもコピーもできません。**クリア** は使えます。 |
+| `curiosPouchKeepOnDeath` | `true`：Curiosスロットのポーチは死亡しても残ります。`false`：通常のCuriosのルールに従います。 |
+
+## 「無効化」してもできないこと
+
+`...Enabled` の項目はレシピや戦利品を削除しません。無効にしたアイテムもクラフトや入手ができます。完全に取り除くには[データパック](datapacks.mdx)も使ってください。

@@ -1,0 +1,66 @@
+---
+title: Datenpakete
+icon: minecraft:chest
+---
+
+# Datenpakete
+
+Ein Datenpaket liegt in `<world>/datapacks/`, nutzt `pack_format` 48 und wird mit `/reload` angewendet (Änderungen an Bauwerken erfordern einen Neustart der Welt). Um eine Datei des Mods zu überschreiben, verwende denselben Pfad in deinem Paket.
+
+## Ein Rezept entfernen
+
+```json data/ender_logistics_network/recipe/ender_hopper.json
+{
+  "neoforge:conditions": [ { "type": "neoforge:false" } ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [ { "item": "minecraft:stick" } ],
+  "result": { "id": "minecraft:stick" }
+}
+```
+
+## Beute der Bauwerke ändern
+
+Überschreibe eine Datei in `data/ender_logistics_network/loot_table/`:
+
+| Datei | Verwendet von |
+| --- | --- |
+| `chests/ruined_temple_treasure`, `_surface_chest`, `_barrel` | Tempelruine |
+| `archaeology/ruined_temple` | Seltsamer Sand |
+| `chests/ruined_tower_chest`, `_barrel` | Verfallener Turm |
+| `chests/ender_oasis_barrel` | Ender-Oase |
+| `chests/treasure_vault_barrel` | Schatzkammer |
+| `chests/ender_end_junk` | Außenposten im End |
+
+## Ein Bauwerk abschalten
+
+Ersetze seine Biomliste durch eine leere. Tags: `ruined_temple`, `ruined_tower`, `ender_oasis`, `treasure_vault`, `ender_end_outpost` (alle drei End-Gebäude).
+
+```json data/ender_logistics_network/tags/worldgen/biome/has_structure/ruined_temple.json
+{ "replace": true, "values": [] }
+```
+
+Wie oft sie erscheinen, steht in `data/ender_logistics_network/worldgen/structure_set/` (`spacing`, `separation`).
+
+## Beute-Modifikatoren
+
+Der Mod fügt den Ender-Beutel über globale NeoForge-Beutemodifikatoren zur Vanilla-Beute hinzu. Sein Typ `ender_logistics_network:add_item` fügt einen festen Gegenstand hinzu: `conditions`, `item`, `count` (Standard 1).
+
+```json data/ender_logistics_network/loot_modifiers/ender_pouch_from_enderman.json
+{
+  "type": "ender_logistics_network:add_item",
+  "conditions": [
+    { "condition": "neoforge:loot_table_id", "loot_table_id": "minecraft:entities/enderman" },
+    { "condition": "minecraft:random_chance", "chance": 0.05 }
+  ],
+  "item": "ender_logistics_network:ender_pouch",
+  "count": 1
+}
+```
+
+Damit steigt die Drop-Chance beim Enderman von 0,5 % auf 5 %. `chance` auf 0 schaltet ihn ab. Dateien: `ender_pouch_from_` + `enderman`, `village`, `ruined_portal`, `stronghold`.
+
+Ein eigener neuer Modifikator muss in `data/neoforge/loot_modifiers/global_loot_modifiers.json` mit `"replace": false` eingetragen werden.
+
+## Curios
+
+Das Item-Tag `curios:pouch` listet auf, was in den Beutel-Slot passt. Der Slot selbst steht in `data/ender_logistics_network/curios/slots/pouch.json`.

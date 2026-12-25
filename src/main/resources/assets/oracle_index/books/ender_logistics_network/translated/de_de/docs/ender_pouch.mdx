@@ -1,0 +1,62 @@
+---
+title: Ender-Beutel
+icon: ender_logistics_network:ender_pouch
+related_items: ["ender_logistics_network:ender_pouch"]
+---
+
+# Ender-Beutel
+
+## Rezepte
+
+Eines von drei formlosen Rezepten:
+
+![Leder + Enderauge + Faden](@ender_logistics_network:recipe_ender_pouch_1){center width=150}
+
+![Enderauge + Beutel](@ender_logistics_network:recipe_ender_pouch_2){center width=150}
+
+![Verbesserter Beutel + Lohenrute](@ender_logistics_network:recipe_ender_pouch_3){center width=150}
+
+> [!WARNING]
+> Leere den Beutel vorher. Gegenstände in einem Beutel, der im Rezept verwendet wird, gehen verloren.
+
+> [!NOTE]
+> In Minecraft 1.21.1 ist der Vanilla-Beutel experimentell. Rezepte damit brauchen eine Welt mit aktiviertem Beutel-Experiment.
+
+## Modi
+
+| Modus | So erhältst du ihn | Rechtsklick in die Luft öffnet |
+| --- | --- | --- |
+| Endertruhe | Ein neuer, unverbundener Beutel | Deine eigene Endertruhe |
+| Trichterkanal | Schleichen + Rechtsklick auf einen Ender-Trichter | Den Kanal des Trichters mit 9 Slots |
+| Stationskanal | In der Bindestation gebunden oder kopiert | Einen Kanal mit 9 Slots |
+
+Der Tooltip eines verbundenen Beutels zeigt die ersten 6 Zeichen der Kanal-ID. Dieselbe kurze ID steht im Kanalfenster.
+
+![Die drei Aussehen des Beutels](@ender_logistics_network:pouch_modes_de_de){center width=300}
+
+## Mit Blöcken verbinden
+
+- **Ender-Trichter ohne Kanal:** Schleichen + Rechtsklick erzeugt einen Kanal. Ein Trichter nimmt so nur einen Beutel an; weitere Kopien machst du in der [Bindestation](binder_station.mdx).
+- **Leeres Vanilla-Fass:** Mit einem trichtergebundenen Beutel macht Schleichen + Rechtsklick daraus ein [Verbundenes Fass](ender_hopper.mdx). Der Beutel wird verbraucht.
+- Ein Beutel, der seinen Kanal nur von der Station hat (nie von einem Trichter), kann nicht mit Trichter oder Fass verbunden werden.
+- Wird ein trichtergebundener Beutel auf einen anderen freien Ender-Trichter angewendet, erhält er einen **neuen** Kanal und verlässt den alten.
+
+## Curios-Slot
+
+Mit installiertem Curios legst du den Beutel in den Slot **Pouch**.
+
+- Eine Schaltfläche im Inventar öffnet den angelegten Beutel.
+- Die Schaltfläche `<` im geöffneten Fenster führt zurück ins Inventar.
+- Der Beutel bleibt nach dem Tod bei dir (siehe [Konfiguration](config.mdx)).
+
+![Beutel-Schaltfläche im Inventar](@ender_logistics_network:pouch_inventory_button){center width=200}
+
+## Schutz der Endertruhe
+
+Öffnet der Beutel deine Endertruhe, erscheint oben rechts ein **Vorhängeschloss**. Ist es geschlossen (Standard), kann ein unverbundener Beutel nicht versehentlich in die Endertruhe gelegt werden. Verbundene Beutel schon. Klicke auf das Schloss, um das zu ändern; das Spiel merkt sich deine Wahl.
+
+![Schloss-Schaltfläche im Fenster der Endertruhe](@ender_logistics_network:pouch_protection){center width=320}
+
+## Verlorener Kanal
+
+Ein Kanal wird gelöscht, wenn sein Ender-Trichter abgebaut wird. Ein Beutel dieses Kanals meldet dann beim nächsten Benutzen, dass der Kanal verloren ist, und wird zu einem gewöhnlichen Endertruhen-Beutel.

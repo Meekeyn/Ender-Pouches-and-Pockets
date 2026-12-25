@@ -1,0 +1,62 @@
+---
+title: 末影袋
+icon: ender_logistics_network:ender_pouch
+related_items: ["ender_logistics_network:ender_pouch"]
+---
+
+# 末影袋
+
+## 合成配方
+
+以下三个无序配方任选其一：
+
+![皮革 + 末影之眼 + 线](@ender_logistics_network:recipe_ender_pouch_1){center width=150}
+
+![末影之眼 + 收纳袋](@ender_logistics_network:recipe_ender_pouch_2){center width=150}
+
+![高级袋子 + 烈焰棒](@ender_logistics_network:recipe_ender_pouch_3){center width=150}
+
+> [!WARNING]
+> 请先清空袋子。用于合成的袋子里的物品会丢失。
+
+> [!NOTE]
+> Minecraft 1.21.1 中原版收纳袋是实验性内容。使用它的配方需要启用该实验的世界。
+
+## 模式
+
+| 模式 | 获得方式 | 对空右键打开 |
+| --- | --- | --- |
+| 末影箱 | 新的未绑定袋子 | 你自己的末影箱 |
+| 漏斗频道 | 潜行 + 右键点击末影漏斗 | 漏斗的 9 格频道 |
+| 绑定站频道 | 在绑定站中绑定或复制 | 一个 9 格频道 |
+
+已绑定袋子的提示框显示频道 ID 的前 6 个字符。频道界面中显示同样的短 ID。
+
+![袋子的三种外观](@ender_logistics_network:pouch_modes_zh_cn){center width=300}
+
+## 与方块绑定
+
+- **没有频道的末影漏斗：** 潜行 + 右键创建频道。每个漏斗只能这样绑定一个袋子，更多副本请在[绑定站](binder_station.mdx)制作。
+- **空的原版木桶：** 用与漏斗绑定的袋子潜行 + 右键，使其变为[绑定木桶](ender_hopper.mdx)。袋子被消耗。
+- 只从绑定站获得频道（从未来自漏斗）的袋子，无法绑定到漏斗或木桶。
+- 把与漏斗绑定的袋子用在另一个空闲末影漏斗上，会获得**新**频道并离开旧频道。
+
+## Curios 饰品栏
+
+安装 Curios 后，把袋子放入 **Pouch** 饰品栏。
+
+- 物品栏中的按钮可打开佩戴的袋子。
+- 打开界面中的 `<` 按钮返回物品栏。
+- 死亡后袋子仍在身上（见[配置](config.mdx)）。
+
+![物品栏中的袋子按钮](@ender_logistics_network:pouch_inventory_button){center width=200}
+
+## 末影箱保护
+
+用袋子打开末影箱时，右上角会出现**挂锁**按钮。锁上时（默认），无法误把未绑定的袋子放进末影箱。已绑定的袋子可以放入。点击挂锁即可切换，游戏会记住你的选择。
+
+![末影箱界面中的挂锁按钮](@ender_logistics_network:pouch_protection){center width=320}
+
+## 丢失的频道
+
+末影漏斗被破坏时频道会被删除。该频道的袋子在下次使用时会提示频道已丢失，并变回普通的末影箱袋子。

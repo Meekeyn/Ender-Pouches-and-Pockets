@@ -1,0 +1,62 @@
+---
+title: 엔더 주머니
+icon: ender_logistics_network:ender_pouch
+related_items: ["ender_logistics_network:ender_pouch"]
+---
+
+# 엔더 주머니
+
+## 조합법
+
+다음 세 가지 무형 조합법 중 하나:
+
+![가죽 + 엔더의 눈 + 실](@ender_logistics_network:recipe_ender_pouch_1){center width=150}
+
+![엔더의 눈 + 꾸러미](@ender_logistics_network:recipe_ender_pouch_2){center width=150}
+
+![고급 주머니 + 블레이즈 막대](@ender_logistics_network:recipe_ender_pouch_3){center width=150}
+
+> [!WARNING]
+> 먼저 주머니를 비우세요. 조합에 사용한 주머니 안의 아이템은 사라집니다.
+
+> [!NOTE]
+> Minecraft 1.21.1에서 바닐라 꾸러미는 실험 기능입니다. 꾸러미를 쓰는 조합법은 해당 실험을 켠 월드가 필요합니다.
+
+## 모드
+
+| 모드 | 얻는 방법 | 허공에 우클릭하면 열리는 것 |
+| --- | --- | --- |
+| 엔더 상자 | 새로 만든 연결 안 된 주머니 | 자신의 엔더 상자 |
+| 호퍼 채널 | 엔더 호퍼를 웅크린 채 우클릭 | 호퍼의 9칸 채널 |
+| 스테이션 채널 | 연결 스테이션에서 연결 또는 복사 | 9칸 채널 |
+
+연결된 주머니의 툴팁에는 채널 ID의 앞 6자가 표시됩니다. 같은 짧은 ID가 채널 창에도 보입니다.
+
+![주머니의 세 가지 모습](@ender_logistics_network:pouch_modes_ko_kr){center width=300}
+
+## 블록에 연결하기
+
+- **채널 없는 엔더 호퍼:** 웅크린 채 우클릭하면 채널이 만들어집니다. 호퍼는 이 방식으로 주머니 하나만 받습니다. 복사본은 [연결 스테이션](binder_station.mdx)에서 더 만드세요.
+- **빈 바닐라 통:** 호퍼에 연결된 주머니로 웅크린 채 우클릭하면 [연결된 통](ender_hopper.mdx)이 됩니다. 주머니는 소모됩니다.
+- 스테이션에서만 채널을 받은 주머니(호퍼에서 받은 적 없음)는 호퍼나 통에 연결할 수 없습니다.
+- 호퍼에 연결된 주머니를 다른 빈 엔더 호퍼에 쓰면 **새** 채널을 받고 이전 채널을 떠납니다.
+
+## Curios 칸
+
+Curios를 설치했다면 주머니를 **Pouch** 칸에 넣으세요.
+
+- 인벤토리의 버튼으로 착용한 주머니를 엽니다.
+- 열린 창의 `<` 버튼은 인벤토리로 돌아갑니다.
+- 주머니는 죽어도 남습니다([설정](config.mdx) 참고).
+
+![인벤토리의 주머니 버튼](@ender_logistics_network:pouch_inventory_button){center width=200}
+
+## 엔더 상자 보호
+
+주머니로 엔더 상자를 열면 오른쪽 위에 **자물쇠** 버튼이 나타납니다. 잠겨 있으면(기본) 연결되지 않은 주머니를 실수로 엔더 상자에 넣을 수 없습니다. 연결된 주머니는 넣을 수 있습니다. 자물쇠를 클릭해 바꾸며, 선택은 기억됩니다.
+
+![엔더 상자 창의 자물쇠 버튼](@ender_logistics_network:pouch_protection){center width=320}
+
+## 사라진 채널
+
+엔더 호퍼를 부수면 채널이 삭제됩니다. 그 채널의 주머니는 다음에 사용할 때 채널이 사라졌다고 알리고 평범한 엔더 상자 주머니가 됩니다.

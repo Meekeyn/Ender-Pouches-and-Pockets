@@ -1,0 +1,44 @@
+---
+title: Bindestation
+icon: ender_logistics_network:binder_station
+related_items: ["ender_logistics_network:binder_station"]
+---
+
+# Bindestation
+
+Die Station gibt einem Beutel einen Kanal und kopiert ihn auf andere Beutel.
+
+## Rezept
+
+![Weinender Obsidian, Kompass, Diamanten, Werkbank, Obsidian, Uhr](@ender_logistics_network:recipe_binder_station){center width=150}
+
+Block platzieren und rechtsklicken. Mit einer Steinspitzhacke oder besser abbauen.
+
+![Fenster der Station mit Slots](@ender_logistics_network:binder_station_gui){center width=220}
+
+## Slots
+
+| Slot | Position | Zweck |
+| --- | --- | --- |
+| Binden | Links oben | Der Ausgangsbeutel für **ID binden** |
+| Kopie-Eingang | Links unten | Beutel, die den Kanal der Station erhalten |
+| Ausgang | Mitte unten | Der kopierte Beutel |
+| Leeren | Rechts | Ein verbundener Beutel, dessen Kanal entfernt werden soll |
+
+## Einen Beutel kopieren
+
+1. Ausgangsbeutel in den Slot links oben legen und **ID binden** drücken. Ein Beutel ohne Kanal erhält einen neuen; ein verbundener gibt seinen Kanal an die Station.
+2. Einen weiteren Beutel in den Slot links unten legen. Im Ausgang erscheint eine verbundene Kopie.
+3. Kopie nehmen. Der eingelegte Beutel wird verbraucht.
+
+Die Station merkt sich den Kanal, du kannst also später erneut kopieren. Die Kopie eines trichtergebundenen Beutels ist ebenfalls trichtergebunden und kann ein Verbundenes Fass erzeugen.
+
+> [!WARNING]
+> Ein Beutel im Kopie-Eingang verliert seinen bisherigen Kanal.
+
+## Leeren
+
+- Liegt ein verbundener Beutel im rechten Slot, entfernt **Leeren** seinen Kanal. Die Station behält ihre ID.
+- Ist der rechte Slot leer oder liegt dort ein bereits geleerter Beutel, entfernt **Leeren** die ID der Station.
+
+Beim Abbauen der Station fallen die Gegenstände darin heraus. Die ID der Station bleibt nicht erhalten.

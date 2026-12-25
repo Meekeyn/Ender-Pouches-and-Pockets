@@ -1,0 +1,43 @@
+---
+title: 末影漏斗与绑定木桶
+icon: ender_logistics_network:ender_hopper
+related_items: ["ender_logistics_network:ender_hopper", "ender_logistics_network:linked_barrel"]
+---
+
+# 末影漏斗与绑定木桶
+
+## 末影漏斗
+
+![黑曜石、末影之眼、漏斗](@ender_logistics_network:recipe_ender_hopper){center width=150}
+
+用石镐或更好的镐挖取。
+
+### 工作原理
+
+- 手持[末影袋](ender_pouch.mdx)潜行 + 右键点击即可创建频道。之后漏斗使用频道的 9 个槽位，漏斗内原有物品移入频道。
+- 没有频道时，它和普通漏斗一样有 5 个槽位。
+- 每 2 刻工作一次（原版漏斗每 8 刻），会整组吸取掉落物。
+- 兼容其他模组的物品栏，管道也能使用它。
+- 红石信号会让它停止。
+- 绑定漏斗的频道中有物品时，漏斗会让所在区块保持加载。频道清空后约 5 秒内释放。
+
+![显示频道 ID 的末影漏斗界面](@ender_logistics_network:ender_hopper_gui){center width=220}
+
+> [!CAUTION]
+> 破坏已绑定的末影漏斗会让频道内所有物品掉落在地，并**删除频道**。该频道的所有袋子和木桶都会失去连接。
+
+## 绑定木桶
+
+绑定木桶显示频道的 9 个槽位，例如漏斗放在农场，木桶放在基地。
+
+1. 放置一个原版木桶并保持空置。
+2. 手持**与漏斗绑定的**袋子，潜行 + 右键点击木桶。
+
+袋子被消耗，木桶变为绑定木桶。破坏它会返还木桶和绑定的袋子，物品留在频道中。漏斗和管道可以存取物品。
+
+> [!NOTE]
+> 在结构中找到并手动放置的绑定木桶**没有频道**，相当于普通的 9 格容器。破坏它只返还木桶和内容物，不返还袋子。
+
+![补给：食物永不短缺](@ender_logistics_network:hopper_supply_zh_cn){center width=380}
+
+![卸货：矿石直接送回家](@ender_logistics_network:hopper_unload_zh_cn){center width=380}

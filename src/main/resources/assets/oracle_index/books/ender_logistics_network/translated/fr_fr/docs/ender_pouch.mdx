@@ -1,0 +1,62 @@
+---
+title: Bourse de l'Ender
+icon: ender_logistics_network:ender_pouch
+related_items: ["ender_logistics_network:ender_pouch"]
+---
+
+# Bourse de l'Ender
+
+## Recettes
+
+L'une de ces trois recettes sans forme :
+
+![Cuir + œil de l'Ender + fil](@ender_logistics_network:recipe_ender_pouch_1){center width=150}
+
+![Œil de l'Ender + sacoche](@ender_logistics_network:recipe_ender_pouch_2){center width=150}
+
+![Bourse améliorée + bâton de Blaze](@ender_logistics_network:recipe_ender_pouch_3){center width=150}
+
+> [!WARNING]
+> Videz d'abord la bourse. Les objets dans une bourse utilisée en recette sont perdus.
+
+> [!NOTE]
+> Dans Minecraft 1.21.1, la sacoche vanilla est expérimentale. Les recettes qui l'utilisent exigent un monde avec cette expérience activée.
+
+## Modes
+
+| Mode | Comment l'obtenir | Un clic droit dans le vide ouvre |
+| --- | --- | --- |
+| Coffre de l'Ender | Une bourse neuve, non liée | Votre propre coffre de l'Ender |
+| Canal d'entonnoir | Accroupi + clic droit sur un Entonnoir de l'Ender | Le canal de 9 emplacements de l'entonnoir |
+| Canal de station | Liée ou copiée dans la Station de liaison | Un canal de 9 emplacements |
+
+L'infobulle d'une bourse liée affiche les 6 premiers caractères de l'ID du canal. Le même ID court apparaît dans la fenêtre du canal.
+
+![Les trois apparences de la bourse](@ender_logistics_network:pouch_modes_fr_fr){center width=300}
+
+## Lier à des blocs
+
+- **Entonnoir de l'Ender sans canal :** Accroupi + clic droit crée un canal. Un entonnoir n'accepte qu'une bourse ainsi ; faites d'autres copies dans la [Station de liaison](binder_station.mdx).
+- **Tonneau vanilla vide :** avec une bourse liée à un entonnoir, Accroupi + clic droit le transforme en [tonneau lié](ender_hopper.mdx). La bourse est consommée.
+- Une bourse qui a reçu son canal uniquement de la station (jamais d'un entonnoir) ne peut pas être liée à un entonnoir ni à un tonneau.
+- Une bourse liée à un entonnoir utilisée sur un autre Entonnoir de l'Ender libre reçoit un **nouveau** canal et quitte l'ancien.
+
+## Emplacement Curios
+
+Avec Curios, placez la bourse dans l'emplacement **Pouch**.
+
+- Un bouton dans l'inventaire ouvre la bourse équipée.
+- Le bouton `<` de la fenêtre ouverte revient à l'inventaire.
+- La bourse reste avec vous après la mort (voir [Configuration](config.mdx)).
+
+![Bouton de la bourse dans l'inventaire](@ender_logistics_network:pouch_inventory_button){center width=200}
+
+## Protection du coffre de l'Ender
+
+Quand la bourse ouvre votre coffre de l'Ender, un bouton **cadenas** apparaît en haut à droite. Fermé (par défaut), il empêche de ranger par erreur une bourse non liée dans le coffre de l'Ender. Les bourses liées peuvent y entrer. Cliquez sur le cadenas pour changer ; le jeu retient votre choix.
+
+![Bouton cadenas dans la fenêtre du coffre de l'Ender](@ender_logistics_network:pouch_protection){center width=320}
+
+## Canal perdu
+
+Un canal est supprimé quand son Entonnoir de l'Ender est cassé. Une bourse de ce canal signale alors à l'utilisation suivante que le canal est perdu et redevient une bourse ordinaire de coffre de l'Ender.

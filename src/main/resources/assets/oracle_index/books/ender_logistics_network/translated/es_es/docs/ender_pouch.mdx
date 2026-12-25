@@ -1,0 +1,62 @@
+---
+title: Bolsa de Ender
+icon: ender_logistics_network:ender_pouch
+related_items: ["ender_logistics_network:ender_pouch"]
+---
+
+# Bolsa de Ender
+
+## Recetas
+
+Cualquiera de estas tres recetas sin forma:
+
+![Cuero + ojo de Ender + hilo](@ender_logistics_network:recipe_ender_pouch_1){center width=150}
+
+![Ojo de Ender + saco](@ender_logistics_network:recipe_ender_pouch_2){center width=150}
+
+![Bolsa mejorada + vara de blaze](@ender_logistics_network:recipe_ender_pouch_3){center width=150}
+
+> [!WARNING]
+> Vacía primero la bolsa. Los objetos que haya en una bolsa usada en una receta se pierden.
+
+> [!NOTE]
+> En Minecraft 1.21.1 el saco vanilla es experimental. Las recetas que lo usan requieren un mundo con ese experimento activado.
+
+## Modos
+
+| Modo | Cómo se obtiene | Clic derecho al aire abre |
+| --- | --- | --- |
+| Cofre de Ender | Una bolsa nueva, sin enlazar | Tu propio cofre de Ender |
+| Canal de tolva | Agacharse + clic derecho en una Tolva de Ender | El canal de 9 ranuras de la tolva |
+| Canal de estación | Enlazada o copiada en la Estación de enlace | Un canal de 9 ranuras |
+
+La descripción de una bolsa enlazada muestra los 6 primeros caracteres del ID del canal. El mismo ID corto aparece en la ventana del canal.
+
+![Los tres aspectos de la bolsa](@ender_logistics_network:pouch_modes_es_es){center width=300}
+
+## Enlazar con bloques
+
+- **Tolva de Ender sin canal:** Agacharse + clic derecho crea un canal. Una tolva solo acepta una bolsa así; haz más copias en la [Estación de enlace](binder_station.mdx).
+- **Barril vanilla vacío:** con una bolsa enlazada a una tolva, Agacharse + clic derecho lo convierte en un [barril enlazado](ender_hopper.mdx). La bolsa se consume.
+- Una bolsa que obtuvo su canal solo de la estación (nunca de una tolva) no se puede enlazar a una tolva ni a un barril.
+- Una bolsa enlazada a una tolva usada en otra Tolva de Ender libre recibe un canal **nuevo** y abandona el antiguo.
+
+## Ranura de Curios
+
+Con Curios instalado, pon la bolsa en la ranura **Pouch**.
+
+- Un botón del inventario abre la bolsa equipada.
+- El botón `<` de la ventana abierta vuelve al inventario.
+- La bolsa se queda contigo al morir (ver [Configuración](config.mdx)).
+
+![Botón de la bolsa en el inventario](@ender_logistics_network:pouch_inventory_button){center width=200}
+
+## Protección del cofre de Ender
+
+Cuando la bolsa abre tu cofre de Ender, arriba a la derecha aparece un botón de **candado**. Mientras está cerrado (por defecto), no puedes meter por accidente una bolsa sin enlazar en el cofre de Ender. Las enlazadas sí. Haz clic en el candado para cambiarlo; el juego recuerda tu elección.
+
+![Botón de candado en la ventana del cofre de Ender](@ender_logistics_network:pouch_protection){center width=320}
+
+## Canal perdido
+
+Un canal se borra cuando se rompe su Tolva de Ender. Una bolsa de ese canal avisa en el siguiente uso de que el canal se ha perdido y pasa a ser una bolsa normal de cofre de Ender.

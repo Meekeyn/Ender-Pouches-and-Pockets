@@ -1,0 +1,43 @@
+---
+title: Ender-Trichter und Verbundenes Fass
+icon: ender_logistics_network:ender_hopper
+related_items: ["ender_logistics_network:ender_hopper", "ender_logistics_network:linked_barrel"]
+---
+
+# Ender-Trichter und Verbundenes Fass
+
+## Ender-Trichter
+
+![Obsidian, Enderauge, Trichter](@ender_logistics_network:recipe_ender_hopper){center width=150}
+
+Mit einer Steinspitzhacke oder besser abbauen.
+
+### So funktioniert er
+
+- Schleichen + Rechtsklick mit einem [Ender-Beutel](ender_pouch.mdx) erzeugt einen Kanal. Der Trichter nutzt dann die 9 Slots des Kanals. Gegenstände im Trichter wandern in den Kanal.
+- Ohne Kanal hat er die 5 Slots eines normalen Trichters.
+- Er arbeitet alle 2 Ticks (ein Vanilla-Trichter: alle 8) und sammelt ganze fallengelassene Stapel auf.
+- Er funktioniert mit Inventaren anderer Mods, und Rohre können ihn nutzen.
+- Ein Redstone-Signal hält ihn an.
+- Solange der Kanal eines verbundenen Trichters Gegenstände enthält, hält der Trichter seinen Chunk geladen. Ist der Kanal leer, wird der Chunk innerhalb von etwa 5 Sekunden freigegeben.
+
+![Fenster des Ender-Trichters mit Kanal-ID](@ender_logistics_network:ender_hopper_gui){center width=220}
+
+> [!CAUTION]
+> Wird ein verbundener Ender-Trichter abgebaut, fällt der gesamte Kanalinhalt zu Boden und **der Kanal wird gelöscht**. Alle Beutel und Fässer dieses Kanals verlieren die Verbindung.
+
+## Verbundenes Fass
+
+Das Verbundene Fass zeigt die 9 Slots eines Kanals, zum Beispiel in deiner Basis, während der Trichter auf einer Farm steht.
+
+1. Platziere ein Vanilla-Fass und lass es leer.
+2. Halte einen **trichtergebundenen** Beutel und mache Schleichen + Rechtsklick auf das Fass.
+
+Der Beutel wird verbraucht und das Fass wird zum Verbundenen Fass. Beim Abbauen erhältst du das Fass und den verbundenen Beutel zurück; die Gegenstände bleiben im Kanal. Trichter und Rohre können Gegenstände hineinlegen und herausnehmen.
+
+> [!NOTE]
+> Ein Verbundenes Fass, das in einem Bauwerk gefunden und von Hand platziert wurde, hat **keinen Kanal**. Es funktioniert wie ein gewöhnlicher Behälter mit 9 Slots. Beim Abbauen erhältst du ein Fass und seinen Inhalt, ohne Beutel.
+
+![Versorgung: Essen geht nie aus](@ender_logistics_network:hopper_supply_de_de){center width=380}
+
+![Entladen: Erze direkt nach Hause](@ender_logistics_network:hopper_unload_de_de){center width=380}

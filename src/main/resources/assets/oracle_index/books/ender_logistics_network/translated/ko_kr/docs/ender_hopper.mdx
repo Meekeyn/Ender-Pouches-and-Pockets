@@ -1,0 +1,43 @@
+---
+title: 엔더 호퍼와 연결된 통
+icon: ender_logistics_network:ender_hopper
+related_items: ["ender_logistics_network:ender_hopper", "ender_logistics_network:linked_barrel"]
+---
+
+# 엔더 호퍼와 연결된 통
+
+## 엔더 호퍼
+
+![흑요석, 엔더의 눈, 호퍼](@ender_logistics_network:recipe_ender_hopper){center width=150}
+
+돌 이상의 곡괭이로 캡니다.
+
+### 작동 방식
+
+- [엔더 주머니](ender_pouch.mdx)를 들고 웅크린 채 우클릭하면 채널이 만들어집니다. 그러면 호퍼는 채널의 9칸을 사용하며, 안에 있던 아이템은 채널로 옮겨집니다.
+- 채널이 없으면 일반 호퍼처럼 5칸입니다.
+- 2틱마다 작동하고(바닐라 호퍼는 8틱), 떨어진 아이템을 묶음째 줍습니다.
+- 다른 모드의 인벤토리와도 작동하며 파이프로 사용할 수 있습니다.
+- 레드스톤 신호를 받으면 멈춥니다.
+- 연결된 호퍼의 채널에 아이템이 있는 동안 호퍼는 청크를 계속 로드합니다. 채널이 비면 약 5초 안에 해제됩니다.
+
+![채널 ID가 보이는 엔더 호퍼 창](@ender_logistics_network:ender_hopper_gui){center width=220}
+
+> [!CAUTION]
+> 연결된 엔더 호퍼를 부수면 채널의 모든 것이 땅에 떨어지고 **채널이 삭제됩니다**. 그 채널의 모든 주머니와 통은 연결을 잃습니다.
+
+## 연결된 통
+
+연결된 통은 채널의 9칸을 보여 줍니다. 예를 들어 호퍼는 농장에 두고 통은 기지에 둘 수 있습니다.
+
+1. 바닐라 통을 설치하고 비워 둡니다.
+2. **호퍼에 연결된** 주머니를 들고 통을 웅크린 채 우클릭합니다.
+
+주머니는 소모되고 통은 연결된 통이 됩니다. 부수면 통과 연결된 주머니가 돌아오며, 아이템은 채널에 남습니다. 호퍼와 파이프로 넣고 뺄 수 있습니다.
+
+> [!NOTE]
+> 구조물에서 얻어 직접 설치한 연결된 통에는 **채널이 없습니다**. 평범한 9칸 보관함으로 작동합니다. 부수면 주머니 없이 통과 내용물이 돌아옵니다.
+
+![보급: 떨어지지 않는 식량](@ender_logistics_network:hopper_supply_ko_kr){center width=380}
+
+![하역: 광석을 집으로](@ender_logistics_network:hopper_unload_ko_kr){center width=380}

@@ -1,0 +1,63 @@
+---
+title: Konfiguration
+icon: minecraft:comparator
+---
+
+# Konfiguration
+
+## Wo man sie ändert
+
+- Im Spiel: **Mods → Ender Pouches & Pockets → Config**.
+- Datei: `config/ender_logistics_network-common.toml`.
+
+> [!IMPORTANT]
+> Auf einem Server die Datei **des Servers** bearbeiten. Das Menü im Spiel ändert nur die Datei auf deinem eigenen Rechner, und sie wird nicht vom Server an die Spieler gesendet. Halte beide gleich.
+
+![Konfigurationsmenü](@ender_logistics_network:config_general){center width=200}
+
+## Standardwerte
+
+```toml ender_logistics_network-common.toml
+curiosPouchKeepOnDeath = true
+advancedBundleCapacity = 64
+advancedBundleMode = "DEFAULT"
+advancedBundleEnabled = true
+linkedBarrelEnabled = true
+woodenHopperEnabled = true
+enderHopperEnabled = true
+enderHopperFunctionEnabled = true
+binderStationPouchCreationEnabled = true
+enderPouchChestEnabled = true
+```
+
+## Verbesserter Beutel
+
+| Option | Werte | Wirkung |
+| --- | --- | --- |
+| `advancedBundleCapacity` | 1–256, Standard 64 | Wie viele Gegenstände hineinpassen. `-` und `+` ändern in 16er-Schritten, oder Zahl eintippen. Beim Verringern bleibt der Inhalt erhalten. |
+| `advancedBundleMode` | `DEFAULT`, `VANILLA_UNSTACKABLES` | Welche Gegenstände angenommen werden, siehe [Verbesserter Beutel](advanced_bundle.mdx) |
+| `advancedBundleEnabled` | Standard true | `false`: der Beutel ist nicht benutzbar. Der Inhalt bleibt, bis du ihn wieder aktivierst. |
+
+## Trichter und Fass
+
+| Option | Wirkung von `false` |
+| --- | --- |
+| `enderHopperEnabled` | Ender-Trichter können nicht platziert werden. Setzt auch die beiden Optionen darunter auf `false`. |
+| `enderHopperFunctionEnabled` | Ender-Trichter bewegen keine Gegenstände, Beutel können nicht mit ihnen verbunden werden. Setzt auch `linkedBarrelEnabled` auf `false`. |
+| `linkedBarrelEnabled` | Fässer können nicht zu Verbundenen Fässern werden, und das Fass-Item kann nicht platziert werden |
+| `woodenHopperEnabled` | Holztrichter können nicht platziert werden. Bereits platzierte funktionieren. |
+
+> [!NOTE]
+> Wird `enderHopperEnabled` wieder eingeschaltet, kehren die abhängigen Optionen nicht zurück. Aktiviere sie selbst.
+
+## Beutel und Station
+
+| Option | Wirkung |
+| --- | --- |
+| `enderPouchChestEnabled` | `false`: ein unverbundener Beutel öffnet die Endertruhe nicht. Kanäle funktionieren weiter. |
+| `binderStationPouchCreationEnabled` | `false`: die Station kann nicht binden oder kopieren. **Leeren** geht weiterhin. |
+| `curiosPouchKeepOnDeath` | `true`: der Beutel im Curios-Slot bleibt beim Tod. `false`: es gelten die üblichen Curios-Regeln. |
+
+## Was „deaktiviert“ nicht tut
+
+Die `...Enabled`-Optionen entfernen weder Rezepte noch Beute. Ein deaktivierter Gegenstand kann weiter hergestellt und gefunden werden. Um ihn ganz zu entfernen, nutze zusätzlich ein [Datenpaket](datapacks.mdx).

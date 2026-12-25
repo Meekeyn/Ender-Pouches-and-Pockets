@@ -1,0 +1,62 @@
+---
+title: Bolsa do Ender
+icon: ender_logistics_network:ender_pouch
+related_items: ["ender_logistics_network:ender_pouch"]
+---
+
+# Bolsa do Ender
+
+## Receitas
+
+Qualquer uma destas três receitas sem formato:
+
+![Couro + olho do Ender + linha](@ender_logistics_network:recipe_ender_pouch_1){center width=150}
+
+![Olho do Ender + trouxa](@ender_logistics_network:recipe_ender_pouch_2){center width=150}
+
+![Bolsa avançada + vara de blaze](@ender_logistics_network:recipe_ender_pouch_3){center width=150}
+
+> [!WARNING]
+> Esvazie a bolsa antes. Itens dentro de uma bolsa usada em receita são perdidos.
+
+> [!NOTE]
+> No Minecraft 1.21.1 a trouxa vanilla é experimental. Receitas com ela exigem um mundo com o experimento ativado.
+
+## Modos
+
+| Modo | Como obter | Clique direito no ar abre |
+| --- | --- | --- |
+| Baú do Ender | Uma bolsa nova, sem vínculo | O seu próprio baú do Ender |
+| Canal de funil | Agachar + clique direito em um Funil do Ender | O canal de 9 espaços do funil |
+| Canal de estação | Vinculada ou copiada na Estação de Vínculo | Um canal de 9 espaços |
+
+A dica de uma bolsa vinculada mostra os 6 primeiros caracteres do ID do canal. O mesmo ID curto aparece na janela do canal.
+
+![Os três visuais da bolsa](@ender_logistics_network:pouch_modes_pt_br){center width=300}
+
+## Vincular a blocos
+
+- **Funil do Ender sem canal:** Agachar + clique direito cria um canal. Um funil aceita só uma bolsa assim; faça mais cópias na [Estação de Vínculo](binder_station.mdx).
+- **Barril vanilla vazio:** com uma bolsa vinculada a um funil, Agachar + clique direito o transforma em um [barril vinculado](ender_hopper.mdx). A bolsa é consumida.
+- Uma bolsa que recebeu o canal só da estação (nunca de um funil) não pode ser vinculada a um funil nem a um barril.
+- Uma bolsa vinculada a um funil usada em outro Funil do Ender livre recebe um canal **novo** e deixa o antigo.
+
+## Espaço do Curios
+
+Com o Curios instalado, coloque a bolsa no espaço **Pouch**.
+
+- Um botão no inventário abre a bolsa equipada.
+- O botão `<` na janela aberta volta ao inventário.
+- A bolsa fica com você após a morte (veja [Configuração](config.mdx)).
+
+![Botão da bolsa no inventário](@ender_logistics_network:pouch_inventory_button){center width=200}
+
+## Proteção do baú do Ender
+
+Quando a bolsa abre o seu baú do Ender, aparece um botão de **cadeado** no canto superior direito. Fechado (padrão), ele impede que uma bolsa sem vínculo seja colocada no baú por engano. Bolsas vinculadas podem. Clique no cadeado para mudar; o jogo lembra a escolha.
+
+![Botão de cadeado na janela do baú do Ender](@ender_logistics_network:pouch_protection){center width=320}
+
+## Canal perdido
+
+Um canal é apagado quando o Funil do Ender dele é quebrado. Uma bolsa desse canal avisa no próximo uso que o canal foi perdido e vira uma bolsa comum de baú do Ender.

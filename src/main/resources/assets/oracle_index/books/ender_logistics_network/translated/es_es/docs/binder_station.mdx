@@ -1,0 +1,44 @@
+---
+title: Estación de enlace
+icon: ender_logistics_network:binder_station
+related_items: ["ender_logistics_network:binder_station"]
+---
+
+# Estación de enlace
+
+La estación da un canal a una bolsa y lo copia a otras bolsas.
+
+## Receta
+
+![Obsidiana llorosa, brújula, diamantes, mesa de trabajo, obsidiana, reloj](@ender_logistics_network:recipe_binder_station){center width=150}
+
+Coloca el bloque y haz clic derecho. Pícalo con un pico de piedra o mejor.
+
+![Ventana de la estación con sus ranuras](@ender_logistics_network:binder_station_gui){center width=220}
+
+## Ranuras
+
+| Ranura | Posición | Función |
+| --- | --- | --- |
+| Enlace | Izquierda, arriba | La bolsa de origen para **Enlazar ID** |
+| Entrada de copia | Izquierda, abajo | Bolsas que reciben el canal de la estación |
+| Salida | Centro, abajo | La bolsa copiada |
+| Borrado | Derecha | Una bolsa enlazada cuyo canal quieres quitar |
+
+## Hacer una copia de una bolsa
+
+1. Pon la bolsa de origen en la ranura superior izquierda y pulsa **Enlazar ID**. Una bolsa sin canal recibe uno nuevo; una enlazada entrega su canal a la estación.
+2. Pon otra bolsa en la ranura inferior izquierda. En la salida aparece una copia enlazada.
+3. Coge la copia. La bolsa de entrada se consume.
+
+La estación recuerda el canal, así que puedes copiar de nuevo más tarde. La copia de una bolsa enlazada a una tolva también lo está y puede crear un barril enlazado.
+
+> [!WARNING]
+> Una bolsa en la entrada de copia pierde el canal que tuviera.
+
+## Borrar
+
+- Con una bolsa enlazada en la ranura derecha, **Borrar** quita el canal de la bolsa. La estación conserva su ID.
+- Con la ranura derecha vacía, o con una bolsa ya borrada, **Borrar** quita el ID de la estación.
+
+Al romper la estación caen los objetos que contiene. El ID de la estación no se conserva.

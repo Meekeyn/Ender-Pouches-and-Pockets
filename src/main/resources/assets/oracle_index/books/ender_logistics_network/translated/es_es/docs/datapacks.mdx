@@ -1,0 +1,66 @@
+---
+title: Paquetes de datos
+icon: minecraft:chest
+---
+
+# Paquetes de datos
+
+Un paquete de datos va en `<world>/datapacks/`, usa `pack_format` 48 y se aplica con `/reload` (los cambios de estructuras requieren reiniciar el mundo). Para sustituir un archivo del mod, usa la misma ruta en tu paquete.
+
+## Quitar una receta
+
+```json data/ender_logistics_network/recipe/ender_hopper.json
+{
+  "neoforge:conditions": [ { "type": "neoforge:false" } ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [ { "item": "minecraft:stick" } ],
+  "result": { "id": "minecraft:stick" }
+}
+```
+
+## Cambiar el botín de las estructuras
+
+Sustituye un archivo de `data/ender_logistics_network/loot_table/`:
+
+| Archivo | Usado por |
+| --- | --- |
+| `chests/ruined_temple_treasure`, `_surface_chest`, `_barrel` | Templo en ruinas |
+| `archaeology/ruined_temple` | Arena sospechosa |
+| `chests/ruined_tower_chest`, `_barrel` | Torre derruida |
+| `chests/ender_oasis_barrel` | Oasis de Ender |
+| `chests/treasure_vault_barrel` | Cámara del tesoro |
+| `chests/ender_end_junk` | Puestos del End |
+
+## Desactivar una estructura
+
+Sustituye su lista de biomas por una vacía. Etiquetas: `ruined_temple`, `ruined_tower`, `ender_oasis`, `treasure_vault`, `ender_end_outpost` (los tres edificios del End).
+
+```json data/ender_logistics_network/tags/worldgen/biome/has_structure/ruined_temple.json
+{ "replace": true, "values": [] }
+```
+
+La frecuencia de aparición se define en `data/ender_logistics_network/worldgen/structure_set/` (`spacing`, `separation`).
+
+## Modificadores de botín
+
+El mod añade la Bolsa de Ender al botín vanilla con modificadores globales de botín de NeoForge. Su tipo `ender_logistics_network:add_item` añade un objeto fijo: `conditions`, `item`, `count` (por defecto 1).
+
+```json data/ender_logistics_network/loot_modifiers/ender_pouch_from_enderman.json
+{
+  "type": "ender_logistics_network:add_item",
+  "conditions": [
+    { "condition": "neoforge:loot_table_id", "loot_table_id": "minecraft:entities/enderman" },
+    { "condition": "minecraft:random_chance", "chance": 0.05 }
+  ],
+  "item": "ender_logistics_network:ender_pouch",
+  "count": 1
+}
+```
+
+Esto sube la probabilidad del enderman del 0,5 % al 5 %. Pon `chance` en 0 para desactivarlo. Archivos: `ender_pouch_from_` + `enderman`, `village`, `ruined_portal`, `stronghold`.
+
+Un modificador nuevo tuyo debe figurar en `data/neoforge/loot_modifiers/global_loot_modifiers.json` con `"replace": false`.
+
+## Curios
+
+La etiqueta de objetos `curios:pouch` indica qué cabe en la ranura de bolsa. La ranura está definida en `data/ender_logistics_network/curios/slots/pouch.json`.

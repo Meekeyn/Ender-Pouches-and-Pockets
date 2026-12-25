@@ -1,0 +1,44 @@
+---
+title: Estação de Vínculo
+icon: ender_logistics_network:binder_station
+related_items: ["ender_logistics_network:binder_station"]
+---
+
+# Estação de Vínculo
+
+A estação dá um canal a uma bolsa e o copia para outras bolsas.
+
+## Receita
+
+![Obsidiana chorosa, bússola, diamantes, bancada de trabalho, obsidiana, relógio](@ender_logistics_network:recipe_binder_station){center width=150}
+
+Coloque o bloco e clique com o botão direito. Minere com uma picareta de pedra ou melhor.
+
+![Janela da estação com os espaços](@ender_logistics_network:binder_station_gui){center width=220}
+
+## Espaços
+
+| Espaço | Posição | Função |
+| --- | --- | --- |
+| Vínculo | Esquerda, em cima | A bolsa de origem para **Vincular ID** |
+| Entrada de cópia | Esquerda, embaixo | Bolsas que recebem o canal da estação |
+| Saída | Meio, embaixo | A bolsa copiada |
+| Limpeza | Direita | Uma bolsa vinculada cujo canal você quer remover |
+
+## Copiar uma bolsa
+
+1. Coloque a bolsa de origem no espaço superior esquerdo e aperte **Vincular ID**. Uma bolsa sem canal ganha um novo; uma vinculada passa o canal para a estação.
+2. Coloque outra bolsa no espaço inferior esquerdo. Uma cópia vinculada aparece na saída.
+3. Pegue a cópia. A bolsa de entrada é consumida.
+
+A estação lembra o canal, então você pode copiar de novo depois. A cópia de uma bolsa vinculada a um funil também é vinculada a ele e pode criar um barril vinculado.
+
+> [!WARNING]
+> Uma bolsa na entrada de cópia perde o canal que tinha antes.
+
+## Limpar
+
+- Com uma bolsa vinculada no espaço direito, **Limpar** remove o canal da bolsa. A estação mantém o ID.
+- Com o espaço direito vazio, ou com uma bolsa já limpa nele, **Limpar** remove o ID da estação.
+
+Quebrar a estação derruba os itens que estão nela. O ID da estação não é mantido.

@@ -1,0 +1,63 @@
+---
+title: 配置
+icon: minecraft:comparator
+---
+
+# 配置
+
+## 在哪里修改
+
+- 游戏内：**模组 → Ender Pouches & Pockets → 配置**。
+- 文件：`config/ender_logistics_network-common.toml`。
+
+> [!IMPORTANT]
+> 在服务器上请修改**服务器**的文件。游戏内界面只修改你自己电脑上的文件，该文件不会从服务器发送给玩家。请保持两者一致。
+
+![配置界面](@ender_logistics_network:config_general){center width=200}
+
+## 默认值
+
+```toml ender_logistics_network-common.toml
+curiosPouchKeepOnDeath = true
+advancedBundleCapacity = 64
+advancedBundleMode = "DEFAULT"
+advancedBundleEnabled = true
+linkedBarrelEnabled = true
+woodenHopperEnabled = true
+enderHopperEnabled = true
+enderHopperFunctionEnabled = true
+binderStationPouchCreationEnabled = true
+enderPouchChestEnabled = true
+```
+
+## 高级袋子
+
+| 选项 | 取值 | 效果 |
+| --- | --- | --- |
+| `advancedBundleCapacity` | 1–256，默认 64 | 可容纳的数量。`-` 和 `+` 按钮每次增减 16，也可直接输入。调低后已有物品保留。 |
+| `advancedBundleMode` | `DEFAULT`、`VANILLA_UNSTACKABLES` | 接受哪些物品，见[高级袋子](advanced_bundle.mdx) |
+| `advancedBundleEnabled` | 默认 true | `false`：无法使用袋子。内容物保留到重新启用。 |
+
+## 漏斗与木桶
+
+| 选项 | 设为 `false` 的效果 |
+| --- | --- |
+| `enderHopperEnabled` | 无法放置末影漏斗。同时强制下面两项为 `false`。 |
+| `enderHopperFunctionEnabled` | 末影漏斗停止传输物品，且无法绑定袋子。同时强制 `linkedBarrelEnabled` 为 `false`。 |
+| `linkedBarrelEnabled` | 木桶无法变为绑定木桶，且无法放置木桶物品 |
+| `woodenHopperEnabled` | 无法放置木制漏斗。已放置的仍可工作。 |
+
+> [!NOTE]
+> 重新开启 `enderHopperEnabled` 不会恢复依赖的选项，需要手动开启。
+
+## 袋子与绑定站
+
+| 选项 | 效果 |
+| --- | --- |
+| `enderPouchChestEnabled` | `false`：未绑定的袋子无法打开末影箱。频道仍然可用。 |
+| `binderStationPouchCreationEnabled` | `false`：绑定站无法绑定或复制。**清除** 仍可用。 |
+| `curiosPouchKeepOnDeath` | `true`：饰品栏中的袋子死亡后保留。`false`：按 Curios 的常规规则处理。 |
+
+## “禁用”不会做什么
+
+`...Enabled` 选项不会移除配方或战利品。被禁用的物品仍可合成和找到。要彻底移除，请同时使用[数据包](datapacks.mdx)。

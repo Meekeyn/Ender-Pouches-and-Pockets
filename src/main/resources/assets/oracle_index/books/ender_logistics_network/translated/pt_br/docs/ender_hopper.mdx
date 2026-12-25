@@ -1,0 +1,43 @@
+---
+title: Funil do Ender e barril vinculado
+icon: ender_logistics_network:ender_hopper
+related_items: ["ender_logistics_network:ender_hopper", "ender_logistics_network:linked_barrel"]
+---
+
+# Funil do Ender e barril vinculado
+
+## Funil do Ender
+
+![Obsidiana, olho do Ender, funil](@ender_logistics_network:recipe_ender_hopper){center width=150}
+
+Minere com uma picareta de pedra ou melhor.
+
+### Como funciona
+
+- Agache + clique direito nele com uma [Bolsa do Ender](ender_pouch.mdx) para criar um canal. O funil passa a usar os 9 espaços do canal. Os itens que estavam nele vão para o canal.
+- Sem canal, tem os 5 espaços de um funil normal.
+- Age a cada 2 ticks (um funil vanilla: a cada 8) e recolhe pilhas inteiras do chão.
+- Funciona com inventários de outros mods, e tubos podem usá-lo.
+- Um sinal de redstone o desliga.
+- Enquanto o canal de um funil vinculado tiver itens, o funil mantém o chunk carregado. Quando o canal esvazia, o chunk é liberado em cerca de 5 segundos.
+
+![Janela do Funil do Ender com o ID do canal](@ender_logistics_network:ender_hopper_gui){center width=220}
+
+> [!CAUTION]
+> Quebrar um Funil do Ender vinculado derruba no chão tudo o que está no canal e **apaga o canal**. Todas as bolsas e barris desse canal perdem a conexão.
+
+## Barril vinculado
+
+O barril vinculado mostra os 9 espaços de um canal, por exemplo na sua base enquanto o funil está em uma fazenda.
+
+1. Coloque um barril vanilla e deixe-o vazio.
+2. Segure uma bolsa **vinculada a um funil** e faça Agachar + clique direito no barril.
+
+A bolsa é consumida e o barril vira um barril vinculado. Ao quebrá-lo, você recebe o barril e a bolsa vinculada; os itens ficam no canal. Funis e tubos podem colocar e retirar itens.
+
+> [!NOTE]
+> Um barril vinculado encontrado em uma estrutura e colocado à mão **não tem canal**. Funciona como um recipiente comum de 9 espaços. Ao quebrá-lo, você recebe um barril e o conteúdo, sem bolsa.
+
+![Abastecimento: comida que nunca acaba](@ender_logistics_network:hopper_supply_pt_br){center width=380}
+
+![Descarga: mande os minérios para casa](@ender_logistics_network:hopper_unload_pt_br){center width=380}

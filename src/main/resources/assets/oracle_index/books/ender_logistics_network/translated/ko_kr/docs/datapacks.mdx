@@ -1,0 +1,66 @@
+---
+title: 데이터 팩
+icon: minecraft:chest
+---
+
+# 데이터 팩
+
+데이터 팩은 `<world>/datapacks/`에 넣고 `pack_format` 48을 사용하며 `/reload`로 적용합니다(구조물 변경은 월드 재시작 필요). 모드의 파일을 덮어쓰려면 팩에서 같은 경로를 쓰세요.
+
+## 조합법 제거
+
+```json data/ender_logistics_network/recipe/ender_hopper.json
+{
+  "neoforge:conditions": [ { "type": "neoforge:false" } ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [ { "item": "minecraft:stick" } ],
+  "result": { "id": "minecraft:stick" }
+}
+```
+
+## 구조물 전리품 바꾸기
+
+`data/ender_logistics_network/loot_table/`의 파일을 덮어씁니다:
+
+| 파일 | 사용처 |
+| --- | --- |
+| `chests/ruined_temple_treasure`, `_surface_chest`, `_barrel` | 폐허가 된 사원 |
+| `archaeology/ruined_temple` | 수상한 모래 |
+| `chests/ruined_tower_chest`, `_barrel` | 무너진 탑 |
+| `chests/ender_oasis_barrel` | 엔더 오아시스 |
+| `chests/treasure_vault_barrel` | 보물 창고 |
+| `chests/ender_end_junk` | 엔드의 거점 |
+
+## 구조물 끄기
+
+생물 군계 목록을 빈 목록으로 바꿉니다. 태그: `ruined_temple`, `ruined_tower`, `ender_oasis`, `treasure_vault`, `ender_end_outpost`(엔드의 건물 세 개 모두).
+
+```json data/ender_logistics_network/tags/worldgen/biome/has_structure/ruined_temple.json
+{ "replace": true, "values": [] }
+```
+
+등장 빈도는 `data/ender_logistics_network/worldgen/structure_set/`(`spacing`, `separation`)에서 정합니다.
+
+## 전리품 수정자
+
+이 모드는 NeoForge 전역 전리품 수정자로 바닐라 전리품에 엔더 주머니를 추가합니다. `ender_logistics_network:add_item` 유형은 고정 아이템 하나를 추가합니다: `conditions`, `item`, `count`(기본 1).
+
+```json data/ender_logistics_network/loot_modifiers/ender_pouch_from_enderman.json
+{
+  "type": "ender_logistics_network:add_item",
+  "conditions": [
+    { "condition": "neoforge:loot_table_id", "loot_table_id": "minecraft:entities/enderman" },
+    { "condition": "minecraft:random_chance", "chance": 0.05 }
+  ],
+  "item": "ender_logistics_network:ender_pouch",
+  "count": 1
+}
+```
+
+엔더맨의 드롭 확률이 0.5%에서 5%로 오릅니다. `chance`를 0으로 하면 꺼집니다. 파일: `ender_pouch_from_` + `enderman`, `village`, `ruined_portal`, `stronghold`.
+
+직접 만든 새 수정자는 `data/neoforge/loot_modifiers/global_loot_modifiers.json`에 `"replace": false`로 등록해야 합니다.
+
+## Curios
+
+아이템 태그 `curios:pouch`가 주머니 칸에 들어갈 것을 정합니다. 칸 자체는 `data/ender_logistics_network/curios/slots/pouch.json`에 있습니다.
