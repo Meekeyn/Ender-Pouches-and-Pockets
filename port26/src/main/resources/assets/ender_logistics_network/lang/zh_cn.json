@@ -1,4 +1,6 @@
 {
+  "container.ender_logistics_network.wooden_hopper": "木制漏斗",
+  "oracle_index.title.ender_logistics_network": "Ender Pouches & Pockets",
   "itemGroup.ender_logistics_network.main": "Ender Pouches & Pockets",
   "item.ender_logistics_network.ender_pouch": "末影袋",
   "item.ender_logistics_network.ender_hopper": "末影漏斗",
