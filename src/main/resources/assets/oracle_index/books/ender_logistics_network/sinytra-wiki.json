@@ -1,6 +1,7 @@
 {
-  "id": "ender_logistics_network",
+  "id": "ender-logistics-network",
+  "modid": "ender_logistics_network",
   "schema": "1",
   "platforms": { "curseforge": "ender-logistics-network" },
-  "owners": ["Meekeyn"]
+  "owners": ["meekeyn"]
 }
